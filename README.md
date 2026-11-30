@@ -1,16 +1,5 @@
 # UC 标准化算例库
 
-## IEEE经典静态网络输入（2026-11-30）
-
-通过现有ucdi.input 2.0.0接口新增以下3个条目；不是完整多时段UC，缺参、原工作点越限及数据许可未核实均保留在issues中，未求解。
-
-|算例|节点|机组记录|支路|输入状态|
-|---|---:|---:|---:|---|
-|[matpower_ieee39_static_v1](cases/matpower_ieee39_static_v1/README.md)|39|10|46|with_issues|
-|[matpower_ieee118_static_v1](cases/matpower_ieee118_static_v1/README.md)|118|54|186|with_issues|
-|[matpower_ieee300_static_v1](cases/matpower_ieee300_static_v1/README.md)|300|69|411|with_issues|
-
-
 ## 仓库结构与后续增加算例
 
 ```text
@@ -30,7 +19,7 @@ UC_database/
 
 ## 算例索引
 
-共 12 个算例。RPG IEEE24 两版与 RTS24 登记为同一 24 节点基础电网的不同版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族收录6个规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
+共 15 个算例条目：12 个 UC 相关输入或模型版本，以及 3 个经典静态网络输入。RPG IEEE24 两版与 RTS24 登记为同一 24 节点基础电网的不同版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族收录6个规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
 
 ### 单节点
 
@@ -48,6 +37,18 @@ UC_database/
 | [openTEPES RTS24](cases/opentepes_rts24_full_inputs_v1/README.md) | 33 | C | 8,736 原始小时输入校验完成，模型与求解未运行 | [原件恢复](cases/opentepes_rts24_full_inputs_v1/README.md#恢复原件)算例太大，先暂停 |
 | [RPG Lab IEEE24 旧 33 记录版](cases/rpglab_ieee24_legacy33_inputs_v1/README.md) | 33 | D | 1,500 行负荷已逐值核对，旧时段映射待核，未求解 | [机组](cases/rpglab_ieee24_legacy33_inputs_v1/generators.csv) · [负荷](cases/rpglab_ieee24_legacy33_inputs_v1/demand.csv.gz) |
 
+### 39／118／300 节点（静态网络输入）
+
+这三例来自 MATPOWER 7.1，采用现有接口 `ucdi.input 2.0.0`。保留原网络、机组记录、静态负荷和成本；未提供完整多时段 UC 所需的时域、逐时负荷、最小开停机时间和初始连续历史，未补造参数或运行求解。[共享字段与读取说明](docs/profiles/matpower-static-ucdi/README.md)
+
+| 算例 | 节点 | 机组记录 | 支路 | 校验与状态 | 输入与问题 |
+| --- | ---: | ---: | ---: | --- | --- |
+| [IEEE 39](cases/matpower_ieee39_static_v1/README.md) | 39 | 10 | 46 | 源值映射及独审通过；原工作点越限保留，`with_issues` | [JSON](cases/matpower_ieee39_static_v1/input.json) · [问题](cases/matpower_ieee39_static_v1/issues.json) |
+| [IEEE 118](cases/matpower_ieee118_static_v1/README.md) | 118 | 54 | 186 | 源值映射及独审通过；线路热限未给，`with_issues` | [JSON](cases/matpower_ieee118_static_v1/input.json) · [问题](cases/matpower_ieee118_static_v1/issues.json) |
+| [IEEE 300](cases/matpower_ieee300_static_v1/README.md) | 300 | 69 | 411 | 源值映射及独审通过；原工作点越限、负负荷及未给热限保留，`with_issues` | [JSON](cases/matpower_ieee300_static_v1/input.json) · [问题](cases/matpower_ieee300_static_v1/issues.json) |
+
+三例共 18,024 个源数表单元格逐值核对；独立审查通过，未验证潮流或 UC 求解可行性。IEEE 118／300 的 RATE_A 为 0，按原格式表示不设该上限，不是零输送容量。来源与哈希见每例 provenance.json，原工作点、UC 缺参及未导出显示名见 issues.json。数据再分发许可仍为 `UNVERIFIED`，不将 MATPOWER 软件 BSD 许可套用于算例数据。
+
 ### 节点信息未提供
 
 | 算例 | 机组记录 | 完备度 | 校验与结果 | 输入 |
@@ -64,6 +65,8 @@ UC_database/
 ## 下载原始输入或按需生成 MATLAB 文件
 
 OR-LIB 各行的 **JSON** 链接打开正式输入，可在 GitHub 文件页下载。需要 MATLAB 文件时，运行 [转换工具](docs/matlab-export.md)，选中已下载的 JSON，再选择另存位置。工具从同一份输入生成本地 `.mat`，仓库只维护正式输入。当前转换入口支持上表三份 OR-LIB 单节点 24 小时 JSON。
+
+IEEE 39／118／300 可通过上表 JSON 链接下载标准输入，并同时查看配套问题文件；其协议及 Python／MATLAB 读取方法见[静态网络接口说明](docs/profiles/matpower-static-ucdi/README.md)。上述 OR-LIB 转换工具的支持范围不据此扩展到这三例。
 
 ## RPG Lab IEEE24 原模型算例 v1
 
