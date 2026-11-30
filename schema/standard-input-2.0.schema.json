@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ucdi:input:2.0.0",
+  "title": "Readable UC input protocol 2 (supplied values)",
+  "type": "object",
+  "required": [
+    "format",
+    "version",
+    "case_id",
+    "data"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "ucdi.input"
+    },
+    "version": {
+      "const": "2.0.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "generators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "loads": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "reserves": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "costs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "time": {
+          "type": "object"
+        },
+        "units": {
+          "type": "object"
+        },
+        "network": {
+          "type": "object"
+        },
+        "extensions": {
+          "type": "object"
+        },
+        "conventions": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

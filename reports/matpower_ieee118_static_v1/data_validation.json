@@ -1,0 +1,44 @@
+{
+  "case_id": "matpower_ieee118_static_v1",
+  "checked_on": "2026-11-30",
+  "source_sha256": "bc2e6f22b4b9e776572885ee4b50e4f4ab2ee0c5577e9126e86d906f14c4b5f7",
+  "input_sha256": "6796cc958d2edc609ec26efacd8e141385363d4abc11a4aa4102f7802f447b56",
+  "issues_sha256": "86f6a1cdd7cd56e2aeb6dbe86957f156e0cd2b97e8e2bdebcf7c7f7c1b075957",
+  "counts": {
+    "bus": 118,
+    "gen": 54,
+    "branch": 186,
+    "gencost": 54
+  },
+  "source_numeric_cells_compared": 5464,
+  "exact_decimal_comparison": "passed",
+  "matlab_double_comparison": "passed",
+  "schema_validation": "passed",
+  "reference_integrity": "passed",
+  "standard_api_pair_readback": "passed",
+  "no_fabricated_uc_fields": "passed",
+  "source_quality_findings": [
+    {
+      "code": "SOURCE_BRANCH_LIMIT_NOT_SPECIFIED",
+      "severity": "warning",
+      "path": "/data/network/branches",
+      "message": "来源RATE_A为0，MATPOWER按不设该上限处理；不解释为零容量，也不代表已知工程热限。",
+      "count": 186
+    }
+  ],
+  "issue_counts": {
+    "UNMAPPED_FIELD": 1,
+    "NO_CHRONOLOGICAL_UC_MAPPING": 1,
+    "UC_OPERATING_PARAMETERS_UNCONFIRMED": 1,
+    "UC_RESERVES_UNCONFIRMED": 1,
+    "AUDIT_VIEW_OMITTED": 1,
+    "SOURCE_BRANCH_LIMIT_NOT_SPECIFIED": 1,
+    "DATA_REDISTRIBUTION_PERMISSION_UNVERIFIED": 1,
+    "UC_TIME_INPUTS_NOT_SUPPLIED": 1,
+    "COST_CURRENCY_AND_OFFLINE_CONVENTION_UNVERIFIED": 1
+  },
+  "data_state": "with_issues",
+  "validation_scope": "Source identity, literal numeric values, MATLAB representation, schemas, IDs and supplied static limits; no power-flow equations or solver feasibility evaluated.",
+  "model_execution": "not_run",
+  "solve_status": "not_run"
+}

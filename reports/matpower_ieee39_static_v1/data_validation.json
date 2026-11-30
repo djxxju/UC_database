@@ -1,0 +1,67 @@
+{
+  "case_id": "matpower_ieee39_static_v1",
+  "checked_on": "2026-11-30",
+  "source_sha256": "440833f998d1d8768c620477dacb6afd4e03f25f394bb0d200524513ad3fdc3c",
+  "input_sha256": "a0677e44cd4ffa52b70f1400ddf1215844ab5b56925a7652fc4820904cdd2fd4",
+  "issues_sha256": "9c61fb2e91f654eba8f5b33233233ba8a952347e59a1a71be6fe2ab5896180c4",
+  "counts": {
+    "bus": 39,
+    "gen": 10,
+    "branch": 46,
+    "gencost": 10
+  },
+  "source_numeric_cells_compared": 1385,
+  "exact_decimal_comparison": "passed",
+  "matlab_double_comparison": "passed",
+  "schema_validation": "passed",
+  "reference_integrity": "passed",
+  "standard_api_pair_readback": "passed",
+  "no_fabricated_uc_fields": "passed",
+  "source_quality_findings": [
+    {
+      "code": "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/generators/1/p_mw",
+      "message": "来源静态工作点超出给定边界；原值保留，未修正或重新求解。",
+      "bus_id": "31",
+      "value": 677.871,
+      "lower": 0,
+      "upper": 646
+    },
+    {
+      "code": "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/generators/7/q_mvar",
+      "message": "来源静态工作点超出给定边界；原值保留，未修正或重新求解。",
+      "bus_id": "37",
+      "value": -1.36945,
+      "lower": 0,
+      "upper": 250
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/35/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "36",
+      "value": 1.0636,
+      "lower": 0.94,
+      "upper": 1.06
+    }
+  ],
+  "issue_counts": {
+    "NO_CHRONOLOGICAL_UC_MAPPING": 1,
+    "UC_OPERATING_PARAMETERS_UNCONFIRMED": 1,
+    "UC_RESERVES_UNCONFIRMED": 1,
+    "AUDIT_VIEW_OMITTED": 1,
+    "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT": 2,
+    "SOURCE_VOLTAGE_OUTSIDE_LIMIT": 1,
+    "DATA_REDISTRIBUTION_PERMISSION_UNVERIFIED": 1,
+    "UC_TIME_INPUTS_NOT_SUPPLIED": 1,
+    "COST_CURRENCY_AND_OFFLINE_CONVENTION_UNVERIFIED": 1
+  },
+  "data_state": "with_issues",
+  "validation_scope": "Source identity, literal numeric values, MATLAB representation, schemas, IDs and supplied static limits; no power-flow equations or solver feasibility evaluated.",
+  "model_execution": "not_run",
+  "solve_status": "not_run"
+}

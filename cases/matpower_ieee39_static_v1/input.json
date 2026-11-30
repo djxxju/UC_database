@@ -1,0 +1,2195 @@
+{
+  "format": "ucdi.input",
+  "version": "2.0.0",
+  "case_id": "matpower_ieee39_static_v1",
+  "data": {
+    "conventions": {
+      "profile_id": "matpower",
+      "branch_rating_unit": "MVA",
+      "impedance_unit": "per_unit_on_base_mva",
+      "voltage_angle_unit": "degree",
+      "rate_zero": "unlimited",
+      "tap_zero": "line_marker",
+      "ramp_agc_unit": "MW/min",
+      "ramp_10_30_unit": "MW",
+      "ramp_q_unit": "MVAr/min",
+      "cost_symbol": "$",
+      "cost_basis": "per_hour; startup/shutdown are separate single amounts",
+      "coefficient_order": "highest_degree_first",
+      "power_sign": "positive consumption; negative injection",
+      "matrix_row_identity": "zero_based_source_row; no deduplication"
+    },
+    "network": {
+      "base_mva": 100,
+      "buses": [
+        {
+          "id": "1",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0393836,
+          "voltage_angle_degree": -13.536602,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "2",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0484941,
+          "voltage_angle_degree": -9.7852666,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "3",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0307077,
+          "voltage_angle_degree": -12.276384,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "4",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.00446,
+          "voltage_angle_degree": -12.626734,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "5",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.0060063,
+          "voltage_angle_degree": -11.192339,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "6",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.0082256,
+          "voltage_angle_degree": -10.40833,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "7",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 0.99839728,
+          "voltage_angle_degree": -12.755626,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "8",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 0.99787232,
+          "voltage_angle_degree": -13.335844,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "9",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.038332,
+          "voltage_angle_degree": -14.178442,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "10",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.0178431,
+          "voltage_angle_degree": -8.170875,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "11",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.0133858,
+          "voltage_angle_degree": -8.9369663,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "12",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.000815,
+          "voltage_angle_degree": -8.9988236,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "13",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.014923,
+          "voltage_angle_degree": -8.9299272,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "14",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.012319,
+          "voltage_angle_degree": -10.715295,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "15",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0161854,
+          "voltage_angle_degree": -11.345399,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "16",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0325203,
+          "voltage_angle_degree": -10.033348,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "17",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0342365,
+          "voltage_angle_degree": -11.116436,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "18",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0315726,
+          "voltage_angle_degree": -11.986168,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "19",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0501068,
+          "voltage_angle_degree": -5.4100729,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "20",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 0.99101054,
+          "voltage_angle_degree": -6.8211783,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "21",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0323192,
+          "voltage_angle_degree": -7.6287461,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "22",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0501427,
+          "voltage_angle_degree": -3.1831199,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "23",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0451451,
+          "voltage_angle_degree": -3.3812763,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "24",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.038001,
+          "voltage_angle_degree": -9.9137585,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "25",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0576827,
+          "voltage_angle_degree": -8.3692354,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "26",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0525613,
+          "voltage_angle_degree": -9.4387696,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "27",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0383449,
+          "voltage_angle_degree": -11.362152,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "28",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0503737,
+          "voltage_angle_degree": -5.9283592,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "29",
+          "bus_type": 1,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0501149,
+          "voltage_angle_degree": -3.1698741,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "30",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0499,
+          "voltage_angle_degree": -7.3704746,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "31",
+          "bus_type": 3,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 0.982,
+          "voltage_angle_degree": 0,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "32",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 0.9841,
+          "voltage_angle_degree": -0.1884374,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "33",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 0.9972,
+          "voltage_angle_degree": -0.19317445,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "34",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0123,
+          "voltage_angle_degree": -1.631119,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "35",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0494,
+          "voltage_angle_degree": 1.7765069,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "36",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0636,
+          "voltage_angle_degree": 4.4684374,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "37",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 2,
+          "voltage_magnitude_pu": 1.0275,
+          "voltage_angle_degree": -1.5828988,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "38",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 3,
+          "voltage_magnitude_pu": 1.0265,
+          "voltage_angle_degree": 3.8928177,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        },
+        {
+          "id": "39",
+          "bus_type": 2,
+          "g_shunt_mw": 0,
+          "b_shunt_mvar": 0,
+          "area": 1,
+          "voltage_magnitude_pu": 1.03,
+          "voltage_angle_degree": -14.535256,
+          "base_kv": 345,
+          "zone": 1,
+          "v_max_pu": 1.06,
+          "v_min_pu": 0.94
+        }
+      ],
+      "branches": [
+        {
+          "id": "branch:0",
+          "from_bus_id": "1",
+          "to_bus_id": "2",
+          "r_pu": 0.0035,
+          "x_pu": 0.0411,
+          "b_pu": 0.6987,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:1",
+          "from_bus_id": "1",
+          "to_bus_id": "39",
+          "r_pu": 0.001,
+          "x_pu": 0.025,
+          "b_pu": 0.75,
+          "rating_a_mva": 1000,
+          "rating_b_mva": 1000,
+          "rating_c_mva": 1000,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:2",
+          "from_bus_id": "2",
+          "to_bus_id": "3",
+          "r_pu": 0.0013,
+          "x_pu": 0.0151,
+          "b_pu": 0.2572,
+          "rating_a_mva": 500,
+          "rating_b_mva": 500,
+          "rating_c_mva": 500,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:3",
+          "from_bus_id": "2",
+          "to_bus_id": "25",
+          "r_pu": 0.007,
+          "x_pu": 0.0086,
+          "b_pu": 0.146,
+          "rating_a_mva": 500,
+          "rating_b_mva": 500,
+          "rating_c_mva": 500,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:4",
+          "from_bus_id": "2",
+          "to_bus_id": "30",
+          "r_pu": 0,
+          "x_pu": 0.0181,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.025,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:5",
+          "from_bus_id": "3",
+          "to_bus_id": "4",
+          "r_pu": 0.0013,
+          "x_pu": 0.0213,
+          "b_pu": 0.2214,
+          "rating_a_mva": 500,
+          "rating_b_mva": 500,
+          "rating_c_mva": 500,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:6",
+          "from_bus_id": "3",
+          "to_bus_id": "18",
+          "r_pu": 0.0011,
+          "x_pu": 0.0133,
+          "b_pu": 0.2138,
+          "rating_a_mva": 500,
+          "rating_b_mva": 500,
+          "rating_c_mva": 500,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:7",
+          "from_bus_id": "4",
+          "to_bus_id": "5",
+          "r_pu": 0.0008,
+          "x_pu": 0.0128,
+          "b_pu": 0.1342,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:8",
+          "from_bus_id": "4",
+          "to_bus_id": "14",
+          "r_pu": 0.0008,
+          "x_pu": 0.0129,
+          "b_pu": 0.1382,
+          "rating_a_mva": 500,
+          "rating_b_mva": 500,
+          "rating_c_mva": 500,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:9",
+          "from_bus_id": "5",
+          "to_bus_id": "6",
+          "r_pu": 0.0002,
+          "x_pu": 0.0026,
+          "b_pu": 0.0434,
+          "rating_a_mva": 1200,
+          "rating_b_mva": 1200,
+          "rating_c_mva": 1200,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:10",
+          "from_bus_id": "5",
+          "to_bus_id": "8",
+          "r_pu": 0.0008,
+          "x_pu": 0.0112,
+          "b_pu": 0.1476,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 900,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:11",
+          "from_bus_id": "6",
+          "to_bus_id": "7",
+          "r_pu": 0.0006,
+          "x_pu": 0.0092,
+          "b_pu": 0.113,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 900,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:12",
+          "from_bus_id": "6",
+          "to_bus_id": "11",
+          "r_pu": 0.0007,
+          "x_pu": 0.0082,
+          "b_pu": 0.1389,
+          "rating_a_mva": 480,
+          "rating_b_mva": 480,
+          "rating_c_mva": 480,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:13",
+          "from_bus_id": "6",
+          "to_bus_id": "31",
+          "r_pu": 0,
+          "x_pu": 0.025,
+          "b_pu": 0,
+          "rating_a_mva": 1800,
+          "rating_b_mva": 1800,
+          "rating_c_mva": 1800,
+          "tap_ratio_code": 1.07,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:14",
+          "from_bus_id": "7",
+          "to_bus_id": "8",
+          "r_pu": 0.0004,
+          "x_pu": 0.0046,
+          "b_pu": 0.078,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 900,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:15",
+          "from_bus_id": "8",
+          "to_bus_id": "9",
+          "r_pu": 0.0023,
+          "x_pu": 0.0363,
+          "b_pu": 0.3804,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 900,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:16",
+          "from_bus_id": "9",
+          "to_bus_id": "39",
+          "r_pu": 0.001,
+          "x_pu": 0.025,
+          "b_pu": 1.2,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 900,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:17",
+          "from_bus_id": "10",
+          "to_bus_id": "11",
+          "r_pu": 0.0004,
+          "x_pu": 0.0043,
+          "b_pu": 0.0729,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:18",
+          "from_bus_id": "10",
+          "to_bus_id": "13",
+          "r_pu": 0.0004,
+          "x_pu": 0.0043,
+          "b_pu": 0.0729,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:19",
+          "from_bus_id": "10",
+          "to_bus_id": "32",
+          "r_pu": 0,
+          "x_pu": 0.02,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.07,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:20",
+          "from_bus_id": "12",
+          "to_bus_id": "11",
+          "r_pu": 0.0016,
+          "x_pu": 0.0435,
+          "b_pu": 0,
+          "rating_a_mva": 500,
+          "rating_b_mva": 500,
+          "rating_c_mva": 500,
+          "tap_ratio_code": 1.006,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:21",
+          "from_bus_id": "12",
+          "to_bus_id": "13",
+          "r_pu": 0.0016,
+          "x_pu": 0.0435,
+          "b_pu": 0,
+          "rating_a_mva": 500,
+          "rating_b_mva": 500,
+          "rating_c_mva": 500,
+          "tap_ratio_code": 1.006,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:22",
+          "from_bus_id": "13",
+          "to_bus_id": "14",
+          "r_pu": 0.0009,
+          "x_pu": 0.0101,
+          "b_pu": 0.1723,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:23",
+          "from_bus_id": "14",
+          "to_bus_id": "15",
+          "r_pu": 0.0018,
+          "x_pu": 0.0217,
+          "b_pu": 0.366,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:24",
+          "from_bus_id": "15",
+          "to_bus_id": "16",
+          "r_pu": 0.0009,
+          "x_pu": 0.0094,
+          "b_pu": 0.171,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:25",
+          "from_bus_id": "16",
+          "to_bus_id": "17",
+          "r_pu": 0.0007,
+          "x_pu": 0.0089,
+          "b_pu": 0.1342,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:26",
+          "from_bus_id": "16",
+          "to_bus_id": "19",
+          "r_pu": 0.0016,
+          "x_pu": 0.0195,
+          "b_pu": 0.304,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:27",
+          "from_bus_id": "16",
+          "to_bus_id": "21",
+          "r_pu": 0.0008,
+          "x_pu": 0.0135,
+          "b_pu": 0.2548,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:28",
+          "from_bus_id": "16",
+          "to_bus_id": "24",
+          "r_pu": 0.0003,
+          "x_pu": 0.0059,
+          "b_pu": 0.068,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:29",
+          "from_bus_id": "17",
+          "to_bus_id": "18",
+          "r_pu": 0.0007,
+          "x_pu": 0.0082,
+          "b_pu": 0.1319,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:30",
+          "from_bus_id": "17",
+          "to_bus_id": "27",
+          "r_pu": 0.0013,
+          "x_pu": 0.0173,
+          "b_pu": 0.3216,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:31",
+          "from_bus_id": "19",
+          "to_bus_id": "20",
+          "r_pu": 0.0007,
+          "x_pu": 0.0138,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.06,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:32",
+          "from_bus_id": "19",
+          "to_bus_id": "33",
+          "r_pu": 0.0007,
+          "x_pu": 0.0142,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.07,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:33",
+          "from_bus_id": "20",
+          "to_bus_id": "34",
+          "r_pu": 0.0009,
+          "x_pu": 0.018,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.009,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:34",
+          "from_bus_id": "21",
+          "to_bus_id": "22",
+          "r_pu": 0.0008,
+          "x_pu": 0.014,
+          "b_pu": 0.2565,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 900,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:35",
+          "from_bus_id": "22",
+          "to_bus_id": "23",
+          "r_pu": 0.0006,
+          "x_pu": 0.0096,
+          "b_pu": 0.1846,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:36",
+          "from_bus_id": "22",
+          "to_bus_id": "35",
+          "r_pu": 0,
+          "x_pu": 0.0143,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.025,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:37",
+          "from_bus_id": "23",
+          "to_bus_id": "24",
+          "r_pu": 0.0022,
+          "x_pu": 0.035,
+          "b_pu": 0.361,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:38",
+          "from_bus_id": "23",
+          "to_bus_id": "36",
+          "r_pu": 0.0005,
+          "x_pu": 0.0272,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:39",
+          "from_bus_id": "25",
+          "to_bus_id": "26",
+          "r_pu": 0.0032,
+          "x_pu": 0.0323,
+          "b_pu": 0.531,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:40",
+          "from_bus_id": "25",
+          "to_bus_id": "37",
+          "r_pu": 0.0006,
+          "x_pu": 0.0232,
+          "b_pu": 0,
+          "rating_a_mva": 900,
+          "rating_b_mva": 900,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.025,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:41",
+          "from_bus_id": "26",
+          "to_bus_id": "27",
+          "r_pu": 0.0014,
+          "x_pu": 0.0147,
+          "b_pu": 0.2396,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:42",
+          "from_bus_id": "26",
+          "to_bus_id": "28",
+          "r_pu": 0.0043,
+          "x_pu": 0.0474,
+          "b_pu": 0.7802,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:43",
+          "from_bus_id": "26",
+          "to_bus_id": "29",
+          "r_pu": 0.0057,
+          "x_pu": 0.0625,
+          "b_pu": 1.029,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:44",
+          "from_bus_id": "28",
+          "to_bus_id": "29",
+          "r_pu": 0.0014,
+          "x_pu": 0.0151,
+          "b_pu": 0.249,
+          "rating_a_mva": 600,
+          "rating_b_mva": 600,
+          "rating_c_mva": 600,
+          "tap_ratio_code": 0,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        },
+        {
+          "id": "branch:45",
+          "from_bus_id": "29",
+          "to_bus_id": "38",
+          "r_pu": 0.0008,
+          "x_pu": 0.0156,
+          "b_pu": 0,
+          "rating_a_mva": 1200,
+          "rating_b_mva": 1200,
+          "rating_c_mva": 2500,
+          "tap_ratio_code": 1.025,
+          "shift_degree": 0,
+          "status": 1,
+          "angle_min_degree": -360,
+          "angle_max_degree": 360
+        }
+      ],
+      "case_format_version": "2"
+    },
+    "generators": [
+      {
+        "id": "gen:0",
+        "bus_id": "30",
+        "voltage_setpoint_pu": 1.0499,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 1040,
+        "Qmin": 140,
+        "Qmax": 400,
+        "p_mw": 250,
+        "q_mvar": 161.762
+      },
+      {
+        "id": "gen:1",
+        "bus_id": "31",
+        "voltage_setpoint_pu": 0.982,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 646,
+        "Qmin": -100,
+        "Qmax": 300,
+        "p_mw": 677.871,
+        "q_mvar": 221.574
+      },
+      {
+        "id": "gen:2",
+        "bus_id": "32",
+        "voltage_setpoint_pu": 0.9841,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 725,
+        "Qmin": 150,
+        "Qmax": 300,
+        "p_mw": 650,
+        "q_mvar": 206.965
+      },
+      {
+        "id": "gen:3",
+        "bus_id": "33",
+        "voltage_setpoint_pu": 0.9972,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 652,
+        "Qmin": 0,
+        "Qmax": 250,
+        "p_mw": 632,
+        "q_mvar": 108.293
+      },
+      {
+        "id": "gen:4",
+        "bus_id": "34",
+        "voltage_setpoint_pu": 1.0123,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 508,
+        "Qmin": 0,
+        "Qmax": 167,
+        "p_mw": 508,
+        "q_mvar": 166.688
+      },
+      {
+        "id": "gen:5",
+        "bus_id": "35",
+        "voltage_setpoint_pu": 1.0494,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 687,
+        "Qmin": -100,
+        "Qmax": 300,
+        "p_mw": 650,
+        "q_mvar": 210.661
+      },
+      {
+        "id": "gen:6",
+        "bus_id": "36",
+        "voltage_setpoint_pu": 1.0636,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 580,
+        "Qmin": 0,
+        "Qmax": 240,
+        "p_mw": 560,
+        "q_mvar": 100.165
+      },
+      {
+        "id": "gen:7",
+        "bus_id": "37",
+        "voltage_setpoint_pu": 1.0275,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 564,
+        "Qmin": 0,
+        "Qmax": 250,
+        "p_mw": 540,
+        "q_mvar": -1.36945
+      },
+      {
+        "id": "gen:8",
+        "bus_id": "38",
+        "voltage_setpoint_pu": 1.0265,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 865,
+        "Qmin": -150,
+        "Qmax": 300,
+        "p_mw": 830,
+        "q_mvar": 21.7327
+      },
+      {
+        "id": "gen:9",
+        "bus_id": "39",
+        "voltage_setpoint_pu": 1.03,
+        "m_base_mva": 100,
+        "status": 1,
+        "pc1_mw": 0,
+        "pc2_mw": 0,
+        "qc1_min_mvar": 0,
+        "qc1_max_mvar": 0,
+        "qc2_min_mvar": 0,
+        "qc2_max_mvar": 0,
+        "ramp_agc_mw_per_min": 0,
+        "ramp_10_mw": 0,
+        "ramp_30_mw": 0,
+        "ramp_q_mvar_per_min": 0,
+        "area_participation_factor": 0,
+        "Pmin": 0,
+        "Pmax": 1100,
+        "Qmin": -100,
+        "Qmax": 300,
+        "p_mw": 1000,
+        "q_mvar": 78.4674
+      }
+    ],
+    "costs": [
+      {
+        "element_id": "gen:0",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:0",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:0",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:1",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:1",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:1",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:2",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:2",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:2",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:3",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:3",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:3",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:4",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:4",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:4",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:5",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:5",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:5",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:6",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:6",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:6",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:7",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:7",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:7",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:8",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:8",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:8",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      },
+      {
+        "element_id": "gen:9",
+        "element_type": "generator",
+        "model": "polynomial",
+        "category": "production",
+        "power_type": "p",
+        "currency_symbol": "$",
+        "time_basis": "hour",
+        "coefficients": {
+          "c0": 0.2,
+          "c1": 0.3,
+          "c2": 0.01
+        }
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:9",
+        "currency_symbol": "$",
+        "category": "startup",
+        "model": "fixed",
+        "time_basis": "per_start",
+        "cost": 0
+      },
+      {
+        "element_type": "generator",
+        "element_id": "gen:9",
+        "currency_symbol": "$",
+        "category": "shutdown",
+        "model": "fixed",
+        "time_basis": "per_shutdown",
+        "cost": 0
+      }
+    ],
+    "units": {
+      "activePower": "MW",
+      "reactivePower": "MVAr"
+    },
+    "loads": [
+      {
+        "id": "load:1",
+        "scope": "bus",
+        "entity_ids": [
+          "1"
+        ],
+        "p_mw": 97.6,
+        "q_mvar": 44.2
+      },
+      {
+        "id": "load:2",
+        "scope": "bus",
+        "entity_ids": [
+          "2"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:3",
+        "scope": "bus",
+        "entity_ids": [
+          "3"
+        ],
+        "p_mw": 322,
+        "q_mvar": 2.4
+      },
+      {
+        "id": "load:4",
+        "scope": "bus",
+        "entity_ids": [
+          "4"
+        ],
+        "p_mw": 500,
+        "q_mvar": 184
+      },
+      {
+        "id": "load:5",
+        "scope": "bus",
+        "entity_ids": [
+          "5"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:6",
+        "scope": "bus",
+        "entity_ids": [
+          "6"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:7",
+        "scope": "bus",
+        "entity_ids": [
+          "7"
+        ],
+        "p_mw": 233.8,
+        "q_mvar": 84
+      },
+      {
+        "id": "load:8",
+        "scope": "bus",
+        "entity_ids": [
+          "8"
+        ],
+        "p_mw": 522,
+        "q_mvar": 176.6
+      },
+      {
+        "id": "load:9",
+        "scope": "bus",
+        "entity_ids": [
+          "9"
+        ],
+        "p_mw": 6.5,
+        "q_mvar": -66.6
+      },
+      {
+        "id": "load:10",
+        "scope": "bus",
+        "entity_ids": [
+          "10"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:11",
+        "scope": "bus",
+        "entity_ids": [
+          "11"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:12",
+        "scope": "bus",
+        "entity_ids": [
+          "12"
+        ],
+        "p_mw": 8.53,
+        "q_mvar": 88
+      },
+      {
+        "id": "load:13",
+        "scope": "bus",
+        "entity_ids": [
+          "13"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:14",
+        "scope": "bus",
+        "entity_ids": [
+          "14"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:15",
+        "scope": "bus",
+        "entity_ids": [
+          "15"
+        ],
+        "p_mw": 320,
+        "q_mvar": 153
+      },
+      {
+        "id": "load:16",
+        "scope": "bus",
+        "entity_ids": [
+          "16"
+        ],
+        "p_mw": 329,
+        "q_mvar": 32.3
+      },
+      {
+        "id": "load:17",
+        "scope": "bus",
+        "entity_ids": [
+          "17"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:18",
+        "scope": "bus",
+        "entity_ids": [
+          "18"
+        ],
+        "p_mw": 158,
+        "q_mvar": 30
+      },
+      {
+        "id": "load:19",
+        "scope": "bus",
+        "entity_ids": [
+          "19"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:20",
+        "scope": "bus",
+        "entity_ids": [
+          "20"
+        ],
+        "p_mw": 680,
+        "q_mvar": 103
+      },
+      {
+        "id": "load:21",
+        "scope": "bus",
+        "entity_ids": [
+          "21"
+        ],
+        "p_mw": 274,
+        "q_mvar": 115
+      },
+      {
+        "id": "load:22",
+        "scope": "bus",
+        "entity_ids": [
+          "22"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:23",
+        "scope": "bus",
+        "entity_ids": [
+          "23"
+        ],
+        "p_mw": 247.5,
+        "q_mvar": 84.6
+      },
+      {
+        "id": "load:24",
+        "scope": "bus",
+        "entity_ids": [
+          "24"
+        ],
+        "p_mw": 308.6,
+        "q_mvar": -92.2
+      },
+      {
+        "id": "load:25",
+        "scope": "bus",
+        "entity_ids": [
+          "25"
+        ],
+        "p_mw": 224,
+        "q_mvar": 47.2
+      },
+      {
+        "id": "load:26",
+        "scope": "bus",
+        "entity_ids": [
+          "26"
+        ],
+        "p_mw": 139,
+        "q_mvar": 17
+      },
+      {
+        "id": "load:27",
+        "scope": "bus",
+        "entity_ids": [
+          "27"
+        ],
+        "p_mw": 281,
+        "q_mvar": 75.5
+      },
+      {
+        "id": "load:28",
+        "scope": "bus",
+        "entity_ids": [
+          "28"
+        ],
+        "p_mw": 206,
+        "q_mvar": 27.6
+      },
+      {
+        "id": "load:29",
+        "scope": "bus",
+        "entity_ids": [
+          "29"
+        ],
+        "p_mw": 283.5,
+        "q_mvar": 26.9
+      },
+      {
+        "id": "load:30",
+        "scope": "bus",
+        "entity_ids": [
+          "30"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:31",
+        "scope": "bus",
+        "entity_ids": [
+          "31"
+        ],
+        "p_mw": 9.2,
+        "q_mvar": 4.6
+      },
+      {
+        "id": "load:32",
+        "scope": "bus",
+        "entity_ids": [
+          "32"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:33",
+        "scope": "bus",
+        "entity_ids": [
+          "33"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:34",
+        "scope": "bus",
+        "entity_ids": [
+          "34"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:35",
+        "scope": "bus",
+        "entity_ids": [
+          "35"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:36",
+        "scope": "bus",
+        "entity_ids": [
+          "36"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:37",
+        "scope": "bus",
+        "entity_ids": [
+          "37"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:38",
+        "scope": "bus",
+        "entity_ids": [
+          "38"
+        ],
+        "p_mw": 0,
+        "q_mvar": 0
+      },
+      {
+        "id": "load:39",
+        "scope": "bus",
+        "entity_ids": [
+          "39"
+        ],
+        "p_mw": 1104,
+        "q_mvar": 250
+      }
+    ]
+  }
+}

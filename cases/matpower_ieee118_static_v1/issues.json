@@ -1,0 +1,86 @@
+{
+  "format": "ucdi.issues",
+  "version": "2.0.0",
+  "case_id": "matpower_ieee118_static_v1",
+  "status": "with_issues",
+  "profile": "matpower",
+  "source": {
+    "name": "case118.json",
+    "sha256": "e73345d0436d0df4d5245cc052a5147f03621f33f1571c525e978220d735951f"
+  },
+  "items": [
+    {
+      "code": "UNMAPPED_FIELD",
+      "severity": "warning",
+      "path": "/bus_name",
+      "message": "原文件已提供该字段，尚未纳入标准输入；数值保留在来源文件，未写入input.json。",
+      "source_path": "/bus_name",
+      "exported": false,
+      "availability": "observed",
+      "shape": [
+        118
+      ]
+    },
+    {
+      "code": "NO_CHRONOLOGICAL_UC_MAPPING",
+      "severity": "warning",
+      "path": "/data/time",
+      "message": "静态网络未提供可映射的调度时序，调度时域待确认。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_OPERATING_PARAMETERS_UNCONFIRMED",
+      "severity": "warning",
+      "path": "/data/generators",
+      "message": "静态工作点仅表示来源运行参数，UC初态、最小开停机时间及普通爬坡参数待确认。",
+      "scope": "generators",
+      "count": 54,
+      "all_records": true,
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_RESERVES_UNCONFIRMED",
+      "severity": "warning",
+      "path": "/data/reserves",
+      "message": "静态网络的备用产品及需求待确认。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "AUDIT_VIEW_OMITTED",
+      "severity": "info",
+      "path": "/data",
+      "message": "标准数据视图不嵌入原文及逐字段审计副本；原件保持不变。"
+    },
+    {
+      "code": "SOURCE_BRANCH_LIMIT_NOT_SPECIFIED",
+      "severity": "warning",
+      "path": "/data/network/branches",
+      "message": "来源RATE_A为0，MATPOWER按不设该上限处理；不解释为零容量，也不代表已知工程热限。",
+      "count": 186
+    },
+    {
+      "code": "DATA_REDISTRIBUTION_PERMISSION_UNVERIFIED",
+      "severity": "warning",
+      "path": "",
+      "message": "MATPOWER软件BSD许可不覆盖case数据；本轮未核实覆盖本派生数据的明确再分发许可，不宣称开放数据授权。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_TIME_INPUTS_NOT_SUPPLIED",
+      "severity": "warning",
+      "path": "/data",
+      "message": "本次已核三份静态case未给调度时域、逐时负荷、最小开停机时间、初始连续历史及备用需求；不能作为完整UC直接求解。",
+      "scope": "reviewed_static_source_only",
+      "state": "MISSING"
+    },
+    {
+      "code": "COST_CURRENCY_AND_OFFLINE_CONVENTION_UNVERIFIED",
+      "severity": "warning",
+      "path": "/data/costs",
+      "message": "保留MATPOWER的$符号和小时成本口径；具体币种、价格年及UC离线时多项式常数项的计费规则尚未核实。",
+      "state": "UNVERIFIED"
+    }
+  ],
+  "export_view": "standard",
+  "input_sha256": "6796cc958d2edc609ec26efacd8e141385363d4abc11a4aa4102f7802f447b56"
+}
