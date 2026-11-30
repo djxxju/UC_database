@@ -1,0 +1,97 @@
+{
+  "format": "ucdi.issues",
+  "version": "2.0.0",
+  "case_id": "matpower_ieee39_static_v1",
+  "status": "with_issues",
+  "profile": "matpower",
+  "source": {
+    "name": "case39.json",
+    "sha256": "4eb39257806abc34470e84fffcd573cf0fc9eb8b034047171858c9b6b677e05c"
+  },
+  "items": [
+    {
+      "code": "NO_CHRONOLOGICAL_UC_MAPPING",
+      "severity": "warning",
+      "path": "/data/time",
+      "message": "静态网络未提供可映射的调度时序，调度时域待确认。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_OPERATING_PARAMETERS_UNCONFIRMED",
+      "severity": "warning",
+      "path": "/data/generators",
+      "message": "静态工作点仅表示来源运行参数，UC初态、最小开停机时间及普通爬坡参数待确认。",
+      "scope": "generators",
+      "count": 10,
+      "all_records": true,
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_RESERVES_UNCONFIRMED",
+      "severity": "warning",
+      "path": "/data/reserves",
+      "message": "静态网络的备用产品及需求待确认。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "AUDIT_VIEW_OMITTED",
+      "severity": "info",
+      "path": "/data",
+      "message": "标准数据视图不嵌入原文及逐字段审计副本；原件保持不变。"
+    },
+    {
+      "code": "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/generators/1/p_mw",
+      "message": "来源静态工作点超出给定边界；原值保留，未修正或重新求解。",
+      "bus_id": "31",
+      "value": 677.871,
+      "lower": 0,
+      "upper": 646
+    },
+    {
+      "code": "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/generators/7/q_mvar",
+      "message": "来源静态工作点超出给定边界；原值保留，未修正或重新求解。",
+      "bus_id": "37",
+      "value": -1.36945,
+      "lower": 0,
+      "upper": 250
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/35/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "36",
+      "value": 1.0636,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "DATA_REDISTRIBUTION_PERMISSION_UNVERIFIED",
+      "severity": "warning",
+      "path": "",
+      "message": "MATPOWER软件BSD许可不覆盖case数据；本轮未核实覆盖本派生数据的明确再分发许可，不宣称开放数据授权。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_TIME_INPUTS_NOT_SUPPLIED",
+      "severity": "warning",
+      "path": "/data",
+      "message": "本次已核三份静态case未给调度时域、逐时负荷、最小开停机时间、初始连续历史及备用需求；不能作为完整UC直接求解。",
+      "scope": "reviewed_static_source_only",
+      "state": "MISSING"
+    },
+    {
+      "code": "COST_CURRENCY_AND_OFFLINE_CONVENTION_UNVERIFIED",
+      "severity": "warning",
+      "path": "/data/costs",
+      "message": "保留MATPOWER的$符号和小时成本口径；具体币种、价格年及UC离线时多项式常数项的计费规则尚未核实。",
+      "state": "UNVERIFIED"
+    }
+  ],
+  "export_view": "standard",
+  "input_sha256": "a0677e44cd4ffa52b70f1400ddf1215844ab5b56925a7652fc4820904cdd2fd4"
+}

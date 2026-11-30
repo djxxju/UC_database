@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ucdi:issues:2.0.0",
+  "title": "UC input issues; missing is not zero",
+  "type": "object",
+  "required": [
+    "format",
+    "version",
+    "case_id",
+    "status",
+    "profile",
+    "source",
+    "items"
+  ],
+  "properties": {
+    "format": {
+      "const": "ucdi.issues"
+    },
+    "version": {
+      "const": "2.0.0"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "ready",
+        "with_issues",
+        "invalid",
+        "unsupported"
+      ]
+    },
+    "profile": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "name",
+        "sha256"
+      ]
+    },
+    "input_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "severity",
+          "path",
+          "message"
+        ]
+      }
+    }
+  }
+}

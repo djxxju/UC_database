@@ -1,0 +1,31 @@
+{
+  "case_id": "matpower_ieee39_static_v1",
+  "source_repository": "MATPOWER/matpower",
+  "source_version": "7.1",
+  "source_commit": "67975794a660ea4cf5c7e59204a336c7c1fcbb30",
+  "acquired_on": "2026-11-30",
+  "source_url": "https://raw.githubusercontent.com/MATPOWER/matpower/67975794a660ea4cf5c7e59204a336c7c1fcbb30/data/case39.m",
+  "source_sha256": "440833f998d1d8768c620477dacb6afd4e03f25f394bb0d200524513ad3fdc3c",
+  "source_git_blob_sha1": "5a0836cdcc08d5ffe5b5a2bf0bf4fb0c267ea144",
+  "source_kind": "static_power_flow_and_opf_input",
+  "license_status": "UNVERIFIED",
+  "redistribution_permission": "UNVERIFIED",
+  "license_url": "https://github.com/MATPOWER/matpower/blob/67975794a660ea4cf5c7e59204a336c7c1fcbb30/LICENSE",
+  "license_note": "MATPOWER许可证明确排除case数据；软件BSD-3-Clause不可套用。",
+  "conversion": {
+    "interface_version": "0.6.0",
+    "protocol": "ucdi.input/2.0.0",
+    "export_view": "standard",
+    "source_json_name": "case39.json",
+    "source_json_sha256": "4eb39257806abc34470e84fffcd573cf0fc9eb8b034047171858c9b6b677e05c",
+    "mat_sha256": "179f5119cc5e22d5a999bcb762f6f4d8c5f34d30b3d571d7f531081e05ce8109",
+    "numeric_method": "Fixed-source literal decimals; every matrix entry converted to double equals MATLAB loadcase output; original decimal numbers then passed through existing JSON adapter.",
+    "matlab_version": "R2024a",
+    "interface_source_manifest_sha256": "196e18258fdb0cf8c930d973cee08d2f47908dfbe1c16a031a565b529302e045"
+  },
+  "source_values_modified": false,
+  "model_execution": "not_run",
+  "solve_status": "not_run",
+  "independent_solution_check": "not_run",
+  "profile": "matpower-static-ucdi/1.0.0"
+}

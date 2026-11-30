@@ -1,0 +1,241 @@
+{
+  "format": "ucdi.issues",
+  "version": "2.0.0",
+  "case_id": "matpower_ieee300_static_v1",
+  "status": "with_issues",
+  "profile": "matpower",
+  "source": {
+    "name": "case300.json",
+    "sha256": "6ffb2794821a21ca7badce1e0b52749a555f12cd2a7f1153eaf0e69d621ae668"
+  },
+  "items": [
+    {
+      "code": "NO_CHRONOLOGICAL_UC_MAPPING",
+      "severity": "warning",
+      "path": "/data/time",
+      "message": "静态网络未提供可映射的调度时序，调度时域待确认。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_OPERATING_PARAMETERS_UNCONFIRMED",
+      "severity": "warning",
+      "path": "/data/generators",
+      "message": "静态工作点仅表示来源运行参数，UC初态、最小开停机时间及普通爬坡参数待确认。",
+      "scope": "generators",
+      "count": 69,
+      "all_records": true,
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_RESERVES_UNCONFIRMED",
+      "severity": "warning",
+      "path": "/data/reserves",
+      "message": "静态网络的备用产品及需求待确认。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "AUDIT_VIEW_OMITTED",
+      "severity": "info",
+      "path": "/data",
+      "message": "标准数据视图不嵌入原文及逐字段审计副本；原件保持不变。"
+    },
+    {
+      "code": "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/generators/4/q_mvar",
+      "message": "来源静态工作点超出给定边界；原值保留，未修正或重新求解。",
+      "bus_id": "76",
+      "value": 0,
+      "lower": 12,
+      "upper": 35
+    },
+    {
+      "code": "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/generators/43/q_mvar",
+      "message": "来源静态工作点超出给定边界；原值保留，未修正或重新求解。",
+      "bus_id": "242",
+      "value": 0,
+      "lower": 40,
+      "upper": 100
+    },
+    {
+      "code": "SOURCE_OPERATING_POINT_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/generators/44/q_mvar",
+      "message": "来源静态工作点超出给定边界；原值保留，未修正或重新求解。",
+      "bus_id": "243",
+      "value": 0,
+      "lower": 40,
+      "upper": 80
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/16/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "17",
+      "value": 1.0649,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/95/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "117",
+      "value": 0.9348,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/96/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "118",
+      "value": 0.9298,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/127/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "149",
+      "value": 1.0735,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/148/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "170",
+      "value": 0.929,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/152/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "174",
+      "value": 1.0622,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/156/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "178",
+      "value": 0.9397,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/164/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "186",
+      "value": 1.065,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/165/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "187",
+      "value": 1.065,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/170/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "192",
+      "value": 0.9374,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/279/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "9031",
+      "value": 0.9318,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/281/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "9033",
+      "value": 0.9286,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_VOLTAGE_OUTSIDE_LIMIT",
+      "severity": "warning",
+      "path": "/data/network/buses/286/voltage_magnitude_pu",
+      "message": "来源静态电压超出给定边界；原值保留，不代表本项目求解结果。",
+      "bus_id": "9038",
+      "value": 0.9391,
+      "lower": 0.94,
+      "upper": 1.06
+    },
+    {
+      "code": "SOURCE_BRANCH_LIMIT_NOT_SPECIFIED",
+      "severity": "warning",
+      "path": "/data/network/branches",
+      "message": "来源RATE_A为0，MATPOWER按不设该上限处理；不解释为零容量，也不代表已知工程热限。",
+      "count": 411
+    },
+    {
+      "code": "SOURCE_NEGATIVE_DEMAND_PRESERVED",
+      "severity": "info",
+      "path": "/data/loads",
+      "message": "来源负有功负荷表示净注入，原符号保留，未清零。",
+      "count": 8
+    },
+    {
+      "code": "DATA_REDISTRIBUTION_PERMISSION_UNVERIFIED",
+      "severity": "warning",
+      "path": "",
+      "message": "MATPOWER软件BSD许可不覆盖case数据；本轮未核实覆盖本派生数据的明确再分发许可，不宣称开放数据授权。",
+      "state": "UNVERIFIED"
+    },
+    {
+      "code": "UC_TIME_INPUTS_NOT_SUPPLIED",
+      "severity": "warning",
+      "path": "/data",
+      "message": "本次已核三份静态case未给调度时域、逐时负荷、最小开停机时间、初始连续历史及备用需求；不能作为完整UC直接求解。",
+      "scope": "reviewed_static_source_only",
+      "state": "MISSING"
+    },
+    {
+      "code": "COST_CURRENCY_AND_OFFLINE_CONVENTION_UNVERIFIED",
+      "severity": "warning",
+      "path": "/data/costs",
+      "message": "保留MATPOWER的$符号和小时成本口径；具体币种、价格年及UC离线时多项式常数项的计费规则尚未核实。",
+      "state": "UNVERIFIED"
+    }
+  ],
+  "export_view": "standard",
+  "input_sha256": "56f701e91443efa27935f6aaa3d7fd42858d171bfebe0f4d77a6326aec1ca454"
+}

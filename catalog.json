@@ -1,6 +1,6 @@
 {
-  "case_count": 12,
-  "system_count": 1,
+  "case_count": 15,
+  "system_count": 4,
   "cases": [
     {
       "case_id": "ucjl_orlib_10_0_1_w_native_v1",
@@ -64,7 +64,7 @@
         "summary": "results/orlib_20_0_1_w/reference_results.csv",
         "verification": "results/orlib_20_0_1_w/verification.json",
         "readme": "results/orlib_20_0_1_w/README.md",
-        "target_relative_gap": 1e-05,
+        "target_relative_gap": 0.00001,
         "achieved_relative_gap": 0.0008693708813969019,
         "full_candidates_distributed": false
       },
@@ -102,7 +102,7 @@
         "verification": "results/orlib_50_0_1_w/verification.json",
         "readme": "results/orlib_50_0_1_w/README.md",
         "target_relative_gap": 0.0001,
-        "achieved_relative_gap": 9.96002385679896e-05,
+        "achieved_relative_gap": 0.0000996002385679896,
         "full_candidates_distributed": false
       },
       "distribution_version": "1.0.3",
@@ -142,7 +142,7 @@
         "verification": "results/rpglab_ieee24_native_v1/verification.json",
         "readme": "results/rpglab_ieee24_native_v1/README.md",
         "target_relative_gap": 0.0001,
-        "max_relative_gap": 9.9635698976145e-05,
+        "max_relative_gap": 0.000099635698976145,
         "full_candidates_distributed": false
       },
       "schema_version": "1.1.1",
@@ -416,8 +416,77 @@
         "evidence": "cases/deng2015_uc100_ramp_inputs_v1/README.md"
       },
       "base_parameter_source": "kazarlis1996_table_ii"
+    },
+    {
+      "case_id": "matpower_ieee39_static_v1",
+      "path": "cases/matpower_ieee39_static_v1",
+      "input_file": "cases/matpower_ieee39_static_v1/input.json",
+      "n_generator_records": 10,
+      "n_buses": 39,
+      "n_physical_branches": 46,
+      "classification": "source_value_preserving_static_network_projection",
+      "family": "static_network_inputs",
+      "profile": "matpower-static-ucdi/1.0.0",
+      "schema_version": "2.0.0",
+      "distribution_version": "1.0.0",
+      "data_quality": "with_issues_source_static_limit_violations_preserved",
+      "time_domain_status": "not_supplied_in_reviewed_source",
+      "model_execution": "not_run",
+      "solve_status": "not_run",
+      "independent_solution_check": "not_run",
+      "redistribution_permission": "UNVERIFIED",
+      "validation_report": "reports/matpower_ieee39_static_v1/data_validation.json",
+      "checksum_manifest": "reports/matpower_ieee39_static_v1/checksums.sha256",
+      "independent_input_review": "reports/matpower_ieee39_static_v1/independent_review.json",
+      "independent_input_review_status": "passed_with_disclosed_source_issues"
+    },
+    {
+      "case_id": "matpower_ieee118_static_v1",
+      "path": "cases/matpower_ieee118_static_v1",
+      "input_file": "cases/matpower_ieee118_static_v1/input.json",
+      "n_generator_records": 54,
+      "n_buses": 118,
+      "n_physical_branches": 186,
+      "classification": "source_value_preserving_static_network_projection",
+      "family": "static_network_inputs",
+      "profile": "matpower-static-ucdi/1.0.0",
+      "schema_version": "2.0.0",
+      "distribution_version": "1.0.0",
+      "data_quality": "with_issues_source_static_limit_violations_preserved",
+      "time_domain_status": "not_supplied_in_reviewed_source",
+      "model_execution": "not_run",
+      "solve_status": "not_run",
+      "independent_solution_check": "not_run",
+      "redistribution_permission": "UNVERIFIED",
+      "validation_report": "reports/matpower_ieee118_static_v1/data_validation.json",
+      "checksum_manifest": "reports/matpower_ieee118_static_v1/checksums.sha256",
+      "independent_input_review": "reports/matpower_ieee118_static_v1/independent_review.json",
+      "independent_input_review_status": "passed_with_disclosed_source_issues"
+    },
+    {
+      "case_id": "matpower_ieee300_static_v1",
+      "path": "cases/matpower_ieee300_static_v1",
+      "input_file": "cases/matpower_ieee300_static_v1/input.json",
+      "n_generator_records": 69,
+      "n_buses": 300,
+      "n_physical_branches": 411,
+      "classification": "source_value_preserving_static_network_projection",
+      "family": "static_network_inputs",
+      "profile": "matpower-static-ucdi/1.0.0",
+      "schema_version": "2.0.0",
+      "distribution_version": "1.0.0",
+      "data_quality": "with_issues_source_static_limit_violations_preserved",
+      "time_domain_status": "not_supplied_in_reviewed_source",
+      "model_execution": "not_run",
+      "solve_status": "not_run",
+      "independent_solution_check": "not_run",
+      "redistribution_permission": "UNVERIFIED",
+      "validation_report": "reports/matpower_ieee300_static_v1/data_validation.json",
+      "checksum_manifest": "reports/matpower_ieee300_static_v1/checksums.sha256",
+      "independent_input_review": "reports/matpower_ieee300_static_v1/independent_review.json",
+      "independent_input_review_status": "passed_with_disclosed_source_issues"
     }
   ],
-  "catalog_version": "1.4.0",
-  "system_count_note": "IEEE24原版、旧33记录版、openTEPES RTS24为同一物理基础电网不同版本。OR-LIB三个单节点输入计为一个基准系列。邓俊2015继承Kazarlis1996基础参数的六种规模统一为一个文献基准家族，不按前后文献或复制倍数增加物理电网计数。"
+  "catalog_version": "1.5.0",
+  "system_count_note": "IEEE24原版、旧33记录版、openTEPES RTS24为同一物理基础电网不同版本。OR-LIB三个单节点输入计为一个基准系列。邓俊2015继承Kazarlis1996基础参数的六种规模统一为一个文献基准家族，不按前后文献或复制倍数增加物理电网计数。 本次新增IEEE39、IEEE118、IEEE300三个不同基础网络；均为静态网络输入，不计作完整UC或日样本。"
 }

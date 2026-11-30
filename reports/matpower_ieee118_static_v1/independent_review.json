@@ -1,0 +1,61 @@
+{
+  "case_id": "matpower_ieee118_static_v1",
+  "reviewed_on": "2026-11-30",
+  "reviewer": "independent_review native subagent, fresh context",
+  "model_configuration": "inherited parent configuration; model name not exposed by task runtime; not inferred",
+  "status": "passed_with_source_issues_disclosed",
+  "source_commit": "67975794a660ea4cf5c7e59204a336c7c1fcbb30",
+  "source_sha256": "bc2e6f22b4b9e776572885ee4b50e4f4ab2ee0c5577e9126e86d906f14c4b5f7",
+  "input_sha256": "6796cc958d2edc609ec26efacd8e141385363d4abc11a4aa4102f7802f447b56",
+  "source_numeric_cells_compared": 5464,
+  "all_three_cases_total_cells": 18024,
+  "all_three_cases_checks_passed": 24350,
+  "all_three_cases_checks_failed": 0,
+  "method": "Independent line-state parser from original .m; own mapping comparisons for all bus/gen/branch/gencost cells; source-to-MAT double checks; schema and paired API; source anomalies and original IDs preserved. Did not reuse Lead parser or comparisons.",
+  "fault_injection": [
+    {
+      "fault": "Pmax_plus_one",
+      "detection": [
+        {
+          "table": "gen",
+          "row": 0,
+          "field": "Pmax",
+          "expected": "1040",
+          "actual": 1041
+        }
+      ],
+      "uses_hash": false,
+      "real_files_modified": false
+    },
+    {
+      "fault": "branch_endpoint_to_other_existing_bus",
+      "detection": [
+        {
+          "table": "branch",
+          "row": 0,
+          "field": "to_bus_id",
+          "expected": "2",
+          "actual": "3"
+        }
+      ],
+      "uses_hash": false,
+      "real_files_modified": false
+    }
+  ],
+  "evidence_sha256": {
+    "review.py": "944236547fe5a2677efa842010f30ec0dbeae0235ce3e15f24d968fd11277e90",
+    "result.json": "32ccacfedc7931a8a4eeed54ecef6d50cafe7b97e4ab5627708e448da7b52b95"
+  },
+  "scope": "local fixed-source identity and deterministic projection only; no remote fetch, no solve, no power-flow equation feasibility check",
+  "final_manifests_and_remote_readback": "separate Lead checks; not claimed by this review",
+  "environment": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "versions": {
+      "numpy": "2.2.4",
+      "scipy": "1.15.2",
+      "jsonschema": "4.26.0"
+    }
+  },
+  "blocking_findings": []
+}

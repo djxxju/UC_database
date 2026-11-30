@@ -1,5 +1,16 @@
 # UC 标准化算例库
 
+## IEEE经典静态网络输入（2026-11-30）
+
+通过现有ucdi.input 2.0.0接口新增以下3个条目；不是完整多时段UC，缺参、原工作点越限及数据许可未核实均保留在issues中，未求解。
+
+|算例|节点|机组记录|支路|输入状态|
+|---|---:|---:|---:|---|
+|[matpower_ieee39_static_v1](cases/matpower_ieee39_static_v1/README.md)|39|10|46|with_issues|
+|[matpower_ieee118_static_v1](cases/matpower_ieee118_static_v1/README.md)|118|54|186|with_issues|
+|[matpower_ieee300_static_v1](cases/matpower_ieee300_static_v1/README.md)|300|69|411|with_issues|
+
+
 ## 仓库结构与后续增加算例
 
 ```text
