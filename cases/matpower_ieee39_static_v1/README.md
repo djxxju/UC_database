@@ -1,15 +1,23 @@
-# IEEE 39：MATPOWER 7.1 静态网络输入
+# IEEE 39 静态网络算例（MATPOWER 7.1）
 
-节点 39；机组记录 10；支路 46；有功负荷代数和 6254.23 MW。保留原顺序、原编号、零值和负值；机组记录不等同全部为火电。来源为MATPOWER发布版本，不称IEEE统一UC格式或未经修改的最初原始系统。
+| 项目 | 内容 |
+| --- | --- |
+| 算例 | `matpower_ieee39_static_v1` |
+| 来源 | MATPOWER 7.1发布版；固定提交及原始引用见[来源记录](provenance.json) |
+| 分类 | 静态潮流/最优潮流网络输入；UC调度时域未提供 |
+| 规模与容量 | 39节点、10条机组记录、46条支路；最大有功出力合计7,367 MW |
+| 负荷 | 静态有功负荷代数和6,254.23 MW；无逐时负荷及调度时长 |
+| 网络与限额 | 原节点、端点、并行支路和变压器行保留；支路RATE_A限额按来源保留，单位MVA |
+| 数据版本 | 保留源参数与原顺序，按现有接口ucdi.input 2.0.0整理 |
+| 输入与规则 | [input.json](input.json) · [共享字段与读取方法](../../docs/profiles/matpower-static-ucdi/README.md) |
+| 来源与待核项 | [provenance.json](provenance.json) · [issues.json](issues.json) |
+| 检查与状态 | 源值映射、结构和独立审查通过；with_issues；未求解、未验解 |
+| 权利 | 数据再分发许可UNVERIFIED，不套用MATPOWER的软件BSD许可 |
 
-输入采用现有接口ucdi.input 2.0.0：input.json保存标准参数；issues.json保存缺失、来源异常和许可问题；provenance.json保存固定提交、来源SHA和转换证据。字段及读取方法见[共享说明](../../docs/profiles/matpower-static-ucdi/README.md)。
+**本例注意：**原工作点有母线31有功、37无功及36电压越限，原值保留。母线39的机组记录代表外部互联，不将全部记录称为火电。
 
-这是静态潮流/OPF输入，未给多时段UC所需的逐时负荷、最小开停机时间、初始历史、备用需求和末端规则；未补24小时、未复制Pg为UC初始功率、未将设备status变为初始开机状态。源成本多项式、固定启停费用和单位均按接口保留；$仅是原格式符号。
+**UC适用边界：**未给完整多时段UC所需的逐时负荷、最小开停时间、初始连续历史和备用需求。静态Pg及设备status保持原含义，没有补成UC初态，也没有补24小时。成本和启停费用按原值保留。
 
-RATE_A/B/C=0表示不设该上限，不是零输送能力；TAP=0是普通线路标志。RAMP_AGC单位MW/min，RAMP_10/30是MW，不转换成普通UC爬坡。118和300的RATE_A全为0，工程热限未知。原静态工作点异常见issues与[检查报告](../../reports/matpower_ieee39_static_v1/data_validation.json)，未擅改数据。
+**读取与校验：**参数在input.json的data下，缺参和异常集中查看issues.json。数据检查通过不证明潮流或UC可行；本项目未运行本例潮流、OPF或UC。来源版本、完整SHA及精度记录放在provenance和报告中。
 
-本轮逐值核对1385个源数表单元格；每个源数值转换到double均与MATLAB loadcase/MAT回读一致，正式JSON保留源十进制数值。Schema、引用关联和配套issues哈希检查通过；不代表已验证潮流方程、求解可行性或最优性。未运行潮流、OPF、UC或独立验解，不提供参考解。
-
-来源：[固定版本case39.m](https://raw.githubusercontent.com/MATPOWER/matpower/67975794a660ea4cf5c7e59204a336c7c1fcbb30/data/case39.m)。源SHA256：`440833f998d1d8768c620477dacb6afd4e03f25f394bb0d200524513ad3fdc3c`。原文件的注释包含MATPOWER对基础系统参数的补充/转换记录，应随引用保留其版本区别。
-
-数据许可及再分发许可：UNVERIFIED。[MATPOWER LICENSE](https://github.com/MATPOWER/matpower/blob/67975794a660ea4cf5c7e59204a336c7c1fcbb30/LICENSE)明确将case文件排除在软件BSD之外；本包不把BSD声明成数据许可，也不授予未核实的权利。来源原件与MAT仅留本地缓存，不重复纳入正式库。
+[数据检查](../../reports/matpower_ieee39_static_v1/data_validation.json) · [独立审查](../../reports/matpower_ieee39_static_v1/independent_review.json) · [哈希清单](../../reports/matpower_ieee39_static_v1/checksums.sha256)

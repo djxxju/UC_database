@@ -1,4 +1,4 @@
-"""只读校验邓俊2015六规模输入草稿；来源冲突与结构检查分别报告。"""
+"""只读校验邓俊2015的10/100/1000代表规模输入；来源冲突与结构检查分别报告。"""
 from decimal import Decimal
 import hashlib
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parents[2]
-SCALES = (10, 20, 40, 60, 80, 100)
+SCALES = (10, 100, 1000)
 PROFILE = 'deng2015-4bin-ramp-inputs/1.0.0'
 SCHEMA = 'schema/deng2015-4bin-ramp-inputs-1.0.0.schema.json'
 

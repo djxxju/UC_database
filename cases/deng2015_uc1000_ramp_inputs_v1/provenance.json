@@ -1,0 +1,38 @@
+{
+  "citation": "邓俊等(2015). 一种含四类0-1变量的机组组合混合整数线性规划模型",
+  "source_url": "https://doi.org/10.13334/j.0258-8013.pcsee.2015.11.015",
+  "source_mapping": "../../docs/profiles/deng2015-4bin-ramp-inputs/source_mapping.json",
+  "base_case_id": "deng2015_uc10_ramp_inputs_v1",
+  "copy_factor": 100,
+  "construction": "用户授权项目派生：完整10台块复制100次，单机参数不变，逐时负荷及备用乘100。",
+  "source_verification": {
+    "status": "VERIFIED",
+    "date": "2026-11-22",
+    "scope": "邓俊4.1新增显式参数及规则、其引用[14]前7机爬坡；继承Kazarlis字段沿用已核固定基础版。停机初始出力与规模展开为明确派生，不称作者逐规模文件复现。 此状态仅继承基础10台字段的历史核查；本轮未重读论文，不代表论文提供1000机组原件。"
+  },
+  "redistribution_permission": "UNVERIFIED",
+  "base_parameter_source": "Kazarlis1996 Table II；详见共享source_mapping",
+  "derivation": {
+    "status": "DERIVED",
+    "authorized_on": "2026-12-01",
+    "base_input_sha256": "82279393c1bcf01e1c10cad698ee1c1fbadd1978af908d1934aa11ce919d4f2a",
+    "base_repository_commit": "0bad82bf43bf785783e2ed75dbe426be3446ad9c",
+    "base_input_url": "https://github.com/djxxju/UC_database/blob/0bad82bf43bf785783e2ed75dbe426be3446ad9c/cases/deng2015_uc10_ramp_inputs_v1/input.json",
+    "generator_block_copies": 100,
+    "single_generator_parameter_multiplier": 1,
+    "demand_multiplier": 100,
+    "reserve_multiplier": 100,
+    "horizon_preserved": "24 periods at 1 hour",
+    "author_1000_original_file_claimed": false,
+    "counts_as_new_physical_system": false
+  },
+  "interface_use": {
+    "package_version": "0.6.0",
+    "components": [
+      "standard.read_source",
+      "standard.case_model.source_values",
+      "standard.case_model.exact_json_bytes"
+    ],
+    "scope": "精确JSON读取/生成，物理字段按既有家族规则逐项复制；不声称新版自动识别或求解适配。"
+  }
+}

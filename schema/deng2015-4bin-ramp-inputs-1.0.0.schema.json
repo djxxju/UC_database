@@ -30,7 +30,8 @@
         "deng2015_uc40_ramp_inputs_v1",
         "deng2015_uc60_ramp_inputs_v1",
         "deng2015_uc80_ramp_inputs_v1",
-        "deng2015_uc100_ramp_inputs_v1"
+        "deng2015_uc100_ramp_inputs_v1",
+        "deng2015_uc1000_ramp_inputs_v1"
       ]
     },
     "generator_count": {
@@ -40,7 +41,8 @@
         40,
         60,
         80,
-        100
+        100,
+        1000
       ]
     },
     "horizon_hours": {
@@ -52,7 +54,7 @@
     "generators": {
       "type": "array",
       "minItems": 10,
-      "maxItems": 100,
+      "maxItems": 1000,
       "items": {
         "type": "object",
         "required": [
@@ -81,7 +83,7 @@
           "id": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 100
+            "maximum": 1000
           },
           "pmax_mw": {
             "type": "number",
@@ -129,7 +131,7 @@
           "copy_index": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 10
+            "maximum": 100
           },
           "initial_p": {
             "type": "number",
