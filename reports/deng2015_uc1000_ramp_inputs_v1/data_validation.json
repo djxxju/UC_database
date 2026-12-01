@@ -1,0 +1,56 @@
+{
+  "case_id": "deng2015_uc1000_ramp_inputs_v1",
+  "checked_on": "2026-12-01",
+  "formal_JSON_Schema_validation": {
+    "status": "passed",
+    "schema": "schema/deng2015-4bin-ramp-inputs-1.0.0.schema.json",
+    "schema_sha256": "9c4fcb0aeb75bbda1bf98c214f84e07b0cdbb2a68928b7d22276b4d923ba5de0"
+  },
+  "deterministic_checks": {
+    "parameter_comparisons": 16000,
+    "total_pmax_mw": 166200,
+    "min_margin_mw": 1200.0,
+    "per_period_margin_mw": [
+      89200.0,
+      83700.0,
+      72700.0,
+      61700.0,
+      56200.0,
+      45200.0,
+      39700.0,
+      34200.0,
+      23200.0,
+      12200.0,
+      6700.0,
+      1200.0,
+      12200.0,
+      23200.0,
+      34200.0,
+      50700.0,
+      56200.0,
+      45200.0,
+      34200.0,
+      12200.0,
+      23200.0,
+      45200.0,
+      67200.0,
+      78200.0
+    ]
+  },
+  "source_verification": {
+    "status": "VERIFIED",
+    "date": "2026-11-22",
+    "scope": "邓俊4.1新增显式参数及规则、其引用[14]前7机爬坡；继承Kazarlis字段沿用已核固定基础版。停机初始出力与规模展开为明确派生，不称作者逐规模文件复现。 此状态仅继承基础10台字段的历史核查；本轮未重读论文，不代表论文提供1000机组原件。"
+  },
+  "replication_status": "passed_for_declared_project_rule",
+  "scope": "限定源字段核查及结构/数值/单位/时序/复制/备用/容量必要界；不证明UC可行或作者费用复现。",
+  "input_sha256": "6b9035ecbfd3db8b189ded114c93e274344bc8808238b9fee1dcf25264bc23fb",
+  "validation_code_sha256": "6ccf08493e854f1efbbea7567b5dff02d4356e68e8b7c9d7af9f5f7fc225e130",
+  "model_execution": "not_run",
+  "solve_status": "not_run",
+  "independent_solution_check": "not_run",
+  "publication_readiness": "ready_for_upload_with_disclosed_license_status",
+  "organization": "one_literature_family_representative_scales_10_100_1000",
+  "derivation_identity": "PROJECT_DERIVED_1000",
+  "actual_interface_use": "existing exact JSON reader and serializer; family validator for semantics"
+}

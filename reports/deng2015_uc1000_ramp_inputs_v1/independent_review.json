@@ -1,0 +1,17 @@
+{
+  "case_id": "deng2015_uc1000_ramp_inputs_v1",
+  "reviewed_on": "2026-12-01",
+  "reviewer": "candidate_independent_review native subagent, fresh context",
+  "model_configuration": "inherited parent; no override; actual model name not inferred",
+  "status": "passed_for_declared_project_derivation",
+  "method": "independent comparisons directly from base10 and candidate1000, source identities, full 24h scaling, semantic fault checks and README/index review",
+  "source_input_sha256": "82279393c1bcf01e1c10cad698ee1c1fbadd1978af908d1934aa11ce919d4f2a",
+  "input_sha256": "6b9035ecbfd3db8b189ded114c93e274344bc8808238b9fee1dcf25264bc23fb",
+  "evidence_sha256": {
+    "review_result.json": "4a7aa2e0fea56c242fcf2e81b042446aa179172bb8ee32128fd8f4c9c42390d3",
+    "review_candidate.py": "f872c9bb71cb328432f968bfa18120ae33c8ee47ef102fa52a16432f9456cf3f"
+  },
+  "source_truth_scope": "1000 is a user-authorized project derivation; no new primary-paper verification",
+  "model_execution": "not_run",
+  "independent_solution_check": "not_run"
+}
