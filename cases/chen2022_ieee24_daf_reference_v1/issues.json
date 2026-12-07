@@ -1,0 +1,81 @@
+{
+  "format": "ucdi.issues",
+  "version": "2.0.0",
+  "case_id": "chen2022_ieee24_daf_reference_v1",
+  "status": "with_issues",
+  "profile": "chen2022-ieee24-daf-reference/1.0.0",
+  "source": {
+    "name": "input.json",
+    "sha256": "9088215af34cd17864dd53890a5166ee1088a458a5ce500ae49326926ac4e9ed"
+  },
+  "items": [
+    {
+      "code": "LOAD_SOURCE_CONFLICT",
+      "path": "/data/extensions",
+      "message": "作者MAT与Excel有64555处差异；本包沿代码读取MAT，Excel原件保留。",
+      "severity": "warning"
+    },
+    {
+      "code": "PROFILE_NOT_CPO_REPRODUCTION",
+      "path": "/data/extensions",
+      "message": "使用UC_original的DAF参考profile，未训练CPO的H，未复现论文结果。",
+      "severity": "warning"
+    },
+    {
+      "code": "SOURCE_BOUNDARIES",
+      "path": "/data/extensions",
+      "message": "初态时长与期末规则按作者可见约束保留，不擅自补齐。",
+      "severity": "warning"
+    },
+    {
+      "code": "RESERVE_SOURCE_SEMANTICS",
+      "path": "/data/extensions",
+      "message": "备用等式与耦合已明确保留，通用求解器须解释这些规则；不能仅用两个需求数组代替。",
+      "severity": "warning"
+    },
+    {
+      "code": "BULK_GENERATOR_AXES_CHECK",
+      "path": "/data/extensions",
+      "message": "既有接口对发电机Pmax数组未传入axes检查，已显式声明并由独立核查补充维度/非负检查；接口代码不改。",
+      "severity": "warning"
+    },
+    {
+      "code": "LICENSE_UNVERIFIED",
+      "path": "/data/extensions",
+      "message": "上游仓库及当前固定版本未见明确许可证；再分发授权UNVERIFIED，本包不向第三方源数据附加开放许可。",
+      "severity": "warning"
+    },
+    {
+      "code": "ARRAY_AXES_UNKNOWN",
+      "severity": "warning",
+      "path": "/data/generators/32/Pmax",
+      "message": "数组轴含义未声明，未作推断或转置。"
+    },
+    {
+      "code": "ARRAY_AXES_UNKNOWN",
+      "severity": "warning",
+      "path": "/data/generators/33/Pmax",
+      "message": "数组轴含义未声明，未作推断或转置。"
+    },
+    {
+      "code": "ARRAY_AXES_UNKNOWN",
+      "severity": "warning",
+      "path": "/data/generators/34/Pmax",
+      "message": "数组轴含义未声明，未作推断或转置。"
+    },
+    {
+      "code": "ARRAY_AXES_UNKNOWN",
+      "severity": "warning",
+      "path": "/data/generators/35/Pmax",
+      "message": "数组轴含义未声明，未作推断或转置。"
+    },
+    {
+      "code": "ARRAY_AXES_UNKNOWN",
+      "severity": "warning",
+      "path": "/data/generators/36/Pmax",
+      "message": "数组轴含义未声明，未作推断或转置。"
+    }
+  ],
+  "export_view": "standard",
+  "input_sha256": "9088215af34cd17864dd53890a5166ee1088a458a5ce500ae49326926ac4e9ed"
+}

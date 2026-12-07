@@ -1,5 +1,5 @@
 {
-  "case_count": 12,
+  "case_count": 13,
   "system_count": 4,
   "cases": [
     {
@@ -64,7 +64,7 @@
         "summary": "results/orlib_20_0_1_w/reference_results.csv",
         "verification": "results/orlib_20_0_1_w/verification.json",
         "readme": "results/orlib_20_0_1_w/README.md",
-        "target_relative_gap": 0.00001,
+        "target_relative_gap": 1e-05,
         "achieved_relative_gap": 0.0008693708813969019,
         "full_candidates_distributed": false
       },
@@ -102,7 +102,7 @@
         "verification": "results/orlib_50_0_1_w/verification.json",
         "readme": "results/orlib_50_0_1_w/README.md",
         "target_relative_gap": 0.0001,
-        "achieved_relative_gap": 0.0000996002385679896,
+        "achieved_relative_gap": 9.96002385679896e-05,
         "full_candidates_distributed": false
       },
       "distribution_version": "1.0.3",
@@ -142,7 +142,7 @@
         "verification": "results/rpglab_ieee24_native_v1/verification.json",
         "readme": "results/rpglab_ieee24_native_v1/README.md",
         "target_relative_gap": 0.0001,
-        "max_relative_gap": 0.000099635698976145,
+        "max_relative_gap": 9.9635698976145e-05,
         "full_candidates_distributed": false
       },
       "schema_version": "1.1.1",
@@ -284,6 +284,40 @@
         "evidence": "cases/deng2015_uc100_ramp_inputs_v1/README.md"
       },
       "base_parameter_source": "kazarlis1996_table_ii"
+    },
+    {
+      "case_id": "chen2022_ieee24_daf_reference_v1",
+      "path": "cases/chen2022_ieee24_daf_reference_v1",
+      "n_generator_records": 37,
+      "n_conventional_generators": 32,
+      "n_renewable_generators": 5,
+      "n_buses": 24,
+      "n_physical_branches": 38,
+      "sample_count": 4384,
+      "horizon_per_sample": 24,
+      "time_step_hours": 1,
+      "classification": "source_DAF_reference_profile_lean_standardization",
+      "profile": "chen2022-ieee24-daf-reference/1.0.0",
+      "family": "network_uc_inputs",
+      "schema_version": "2.0.0",
+      "distribution_version": "1.0.0",
+      "data_quality": "with_issues_source_values_checked_all_samples_preserved",
+      "model_execution": "not_run",
+      "solve_status": "not_run",
+      "independent_solution_check": "not_run",
+      "validation_report": "reports/chen2022_ieee24_daf_reference_v1/data_validation.json",
+      "checksum_manifest": "reports/chen2022_ieee24_daf_reference_v1/checksums.sha256",
+      "rights_status": "UNVERIFIED",
+      "base_system_relationship": {
+        "shares_network_topology_with": "rpglab_ieee24_native_v1",
+        "basis": "IEEE RTS24同一24节点基础拓扑的不同文献/机组/时序版本；38支路端点另由发布核查比对"
+      },
+      "data_completeness": {
+        "grade": "C",
+        "reviewed_on": "2026-12-07",
+        "basis": "DAF参考输入已全量转录，初始连续历史未明确；特殊备用规则须按profile实现，未求解",
+        "evidence": "cases/chen2022_ieee24_daf_reference_v1/README.md"
+      }
     },
     {
       "case_id": "matpower_ieee39_static_v1",

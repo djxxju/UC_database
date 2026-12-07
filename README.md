@@ -19,7 +19,7 @@ UC_database/
 
 ## 算例索引
 
-共 12 个算例条目：9 个 UC 相关输入或模型版本，以及 3 个经典静态网络输入。RPG IEEE24 两版与 RTS24 登记为同一 24 节点基础电网的不同版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族，仅保留10/100/1000三个代表规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
+共 13 个算例条目：10 个 UC 相关输入或模型版本，以及 3 个经典静态网络输入。RPG IEEE24 两版、RTS24与Chen2022 DAF参考输入登记为同一24节点基础电网的不同文献版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族，仅保留10/100/1000三个代表规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
 
 ### 单节点
 
@@ -36,6 +36,7 @@ UC_database/
 | [RPG Lab IEEE24 原模型](cases/rpglab_ieee24_native_v1/README.md) | 15 | C | 1,800 个独立 24 小时样本，已求解并独立验解 | [机组](cases/rpglab_ieee24_native_v1/generators.json) · [负荷](cases/rpglab_ieee24_native_v1/demand_wide.csv.gz) |
 | [openTEPES RTS24](cases/opentepes_rts24_full_inputs_v1/README.md) | 33 | C | 8,736 原始小时输入校验完成，模型与求解未运行 | [原件恢复](cases/opentepes_rts24_full_inputs_v1/README.md#恢复原件)算例太大，先暂停 |
 | [RPG Lab IEEE24 旧 33 记录版](cases/rpglab_ieee24_legacy33_inputs_v1/README.md) | 33 | D | 1,500 行负荷已逐值核对，旧时段映射待核，未求解 | [机组](cases/rpglab_ieee24_legacy33_inputs_v1/generators.csv) · [负荷](cases/rpglab_ieee24_legacy33_inputs_v1/demand.csv.gz) |
+| [Chen2022 IEEE24 日前参考输入](cases/chen2022_ieee24_daf_reference_v1/README.md) | 37（32常规+5新能源） | C | 4,384条独立24小时轨迹，源值/接口检查通过，未求解 | [JSON](cases/chen2022_ieee24_daf_reference_v1/input.json) · [问题](cases/chen2022_ieee24_daf_reference_v1/issues.json) |
 
 ### 39／118／300 节点（静态网络输入）
 

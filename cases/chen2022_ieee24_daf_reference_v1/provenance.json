@@ -1,0 +1,154 @@
+{
+  "case_id": "chen2022_ieee24_daf_reference_v1",
+  "profile": "chen2022-ieee24-daf-reference/1.0.0",
+  "distribution_version": "1.0.0",
+  "classification": "source_DAF_reference_profile_lean_standardization",
+  "source": {
+    "repository": "https://github.com/asxadf/Closed_Loop_NCUC_Dataset",
+    "commit": "4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb",
+    "acquired_date": "2026-12-07",
+    "citation": "Xianbang Chen, Yafei Yang, Yikui Liu, Lei Wu. Feature-Driven Economic Improvement for Network-Constrained Unit Commitment: A Closed-Loop Predict-and-Optimize Framework. IEEE TPWRS 37(4), 3104-3118, 2022.",
+    "doi": "10.1109/TPWRS.2021.3128485",
+    "files": [
+      {
+        "path": "CPO_Main/CPO_Database_Belgium_bus24.m",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/CPO_Main/CPO_Database_Belgium_bus24.m",
+        "bytes": 12117,
+        "git_blob_sha1": "861929b96aa4a2d2f5f231ee749c54019637fbc8",
+        "sha256": "e7a36f2e3e3901503d4ed32e1c31b7f4fe43f2f1cbb436b94759e8a78c990bfe"
+      },
+      {
+        "path": "CPO_Main/Main_CPO.m",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/CPO_Main/Main_CPO.m",
+        "bytes": 12382,
+        "git_blob_sha1": "e78c9b9b44d89a426b536947a04dfa6193dbcc89",
+        "sha256": "0fce0d66a35a42d50f71cb43eea0059b10004b8ac5e8c8f4e9677a33afb52f03"
+      },
+      {
+        "path": "CPO_Main/Step_02_DA_UC.m",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/CPO_Main/Step_02_DA_UC.m",
+        "bytes": 8495,
+        "git_blob_sha1": "cb19c7c1b2b0e410f412eafdcbe570037287e5f1",
+        "sha256": "f8943b5ad122b86a143f1b20f8b85f28df5bed36c1ed9ebe901d764f35888fda"
+      },
+      {
+        "path": "Dataset/CPO_Data_Gen_capacity.mat",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Dataset/CPO_Data_Gen_capacity.mat",
+        "bytes": 507,
+        "git_blob_sha1": "e32a1355fbef1e0abf180b9be7fe4924a9535764",
+        "sha256": "2c9efeba3a3df7b7371f1817b86c2df4d4e6fae23f6f4ec4ac0f880f82a0b683"
+      },
+      {
+        "path": "Dataset/CPO_Data_Gen_price.mat",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Dataset/CPO_Data_Gen_price.mat",
+        "bytes": 520,
+        "git_blob_sha1": "0caab58e01a4fb75d010ef32ed8cf64aa6d97cee",
+        "sha256": "332b14a212447986e43c318d01031181808f97b86e6519ad1905c315930c63c0"
+      },
+      {
+        "path": "Dataset/CPO_Data_SPG_DAF.mat",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Dataset/CPO_Data_SPG_DAF.mat",
+        "bytes": 2742146,
+        "git_blob_sha1": "ae76a179d5ae697f0ceef968e1aa0542cf95ba89",
+        "sha256": "7be0c3b84107ceef1a2df8b931b8dcc4cc94cbdef41f462e7f6c46f0513d77a1"
+      },
+      {
+        "path": "Dataset/CPO_Data_WPG_DAF.mat",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Dataset/CPO_Data_WPG_DAF.mat",
+        "bytes": 2444239,
+        "git_blob_sha1": "5b6fc0d1840234e48f3802bb7a29f224bf334739",
+        "sha256": "0817b689c012c7f6df45eb80b6d59734bba250b22f320eb64d3c1dc73888f57a"
+      },
+      {
+        "path": "Dataset/CPO_Data_branch.mat",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Dataset/CPO_Data_branch.mat",
+        "bytes": 325,
+        "git_blob_sha1": "e602009692b8dfe642748760c2b41054b7d10a14",
+        "sha256": "a79634b6ce9819070dbf64a9f3439a9fea2c1102b8776e07be63a002d28236d8"
+      },
+      {
+        "path": "Dataset/CPO_Data_case24_ieee_rts.m",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Dataset/CPO_Data_case24_ieee_rts.m",
+        "bytes": 8576,
+        "git_blob_sha1": "862c195c98e319e858829ebc0dea0f928694b71d",
+        "sha256": "a383a9001fd03ab54b2bc590364a71119fd07e82ab814adfd824ce08f9eb26ce"
+      },
+      {
+        "path": "Dataset/CPO_Data_load_country.mat",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Dataset/CPO_Data_load_country.mat",
+        "bytes": 411284,
+        "git_blob_sha1": "977ae23a39b324018fada8fe402cba10179d0791",
+        "sha256": "4bae44f220e45fe23a010c0448700a8ee12cfb54e7e8d5d59dd666fd4042615d"
+      },
+      {
+        "path": "Load_Elia_Grid_ACT.xlsx",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/Load_Elia_Grid_ACT.xlsx",
+        "bytes": 1166274,
+        "git_blob_sha1": "2c9b4d75f3cb2129596c110759693fe742effdbf",
+        "sha256": "5913255d049390638f1ca66eefa2ceb98c16b11449e9adc00768a68eaf401515"
+      },
+      {
+        "path": "NCUC_Model/UC_original.m",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/NCUC_Model/UC_original.m",
+        "bytes": 9947,
+        "git_blob_sha1": "ae5b9fe9df06e54d303d077b279446abb6a21c11",
+        "sha256": "4fdeac52e312e8e915c2811d0e19b73bc67f4c7a08f662c375857445fcdf9915"
+      },
+      {
+        "path": "System_IEEE_24_bus.xlsx",
+        "url": "https://raw.githubusercontent.com/asxadf/Closed_Loop_NCUC_Dataset/4c1c3c75ee8231f0d1c10ebed8926d9e15c6b1bb/System_IEEE_24_bus.xlsx",
+        "bytes": 25560,
+        "git_blob_sha1": "287150dcd93687f8e0891b29841f58505fb4c3ad",
+        "sha256": "694a3aa16f84dff1a91e624a49961e936cf7a72c3b5a4f04f789be1e5a08a91e"
+      }
+    ]
+  },
+  "rights": {
+    "status": "UNVERIFIED",
+    "checked_on": "2026-12-07",
+    "repository_license_metadata": null,
+    "evidence": "固定提交完整树无LICENSE/COPYING；README请求研究使用时引用论文，未见明确再分发许可证",
+    "grant": "本包不替第三方数据授予开放再分发权利"
+  },
+  "conversion": {
+    "source_standard_input_sha256": "8b264c133e6bf30144257986b32ca52e267ec52e7595cc73bbd04274d9fdc5bf",
+    "published_input_sha256": "9088215af34cd17864dd53890a5166ee1088a458a5ce500ae49326926ac4e9ed",
+    "core_equality": "units/time/generators/loads/reserves/costs/network全部精确相同",
+    "removed_fields": {
+      "actual_RES_available_mw": {
+        "reason": "实测RUM不用于此日前DAF参考模型"
+      },
+      "source_production_coefficients": {
+        "reason": "原二次表可按固定源恢复，活动PWL端点已足够"
+      },
+      "raw_mat_json_index": {
+        "reason": "本地原变量索引不上送，避免断链"
+      },
+      "native_auxiliary_variables": {
+        "reason": "训练特征/历史结果/预生成矩阵不用于此声明输入"
+      }
+    },
+    "kept_sample_count": 4384,
+    "kept_periods_per_sample": 24,
+    "truncation": false,
+    "bulk_encoding": "ucdi f8 little-endian C-order Base64；shape与axes保留"
+  },
+  "validation": {
+    "standard_api": "build_input/save_input/load_input/validate_input",
+    "status": "with_issues",
+    "validation_errors": 0,
+    "source_conversion_independent_checks": 564,
+    "source_conversion_result": "passed; complete local scope on 2026-12-07",
+    "solve_status": "not_run",
+    "CPO_training": "not_run",
+    "solver_compatibility": "not_run"
+  },
+  "excluded_from_distribution": [
+    "原MAT与Excel缓存",
+    "212897959字节原变量JSON",
+    "原论文PDF",
+    "旧版/静态包/CSV重复导出",
+    "转换与审查脚本、备份、工作日志、完整核查中间文件",
+    "参考DAF模型不使用的RUM、训练特征和作者历史结果"
+  ]
+}
