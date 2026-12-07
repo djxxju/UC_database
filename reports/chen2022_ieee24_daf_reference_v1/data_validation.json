@@ -1,0 +1,194 @@
+{
+  "case_id": "chen2022_ieee24_daf_reference_v1",
+  "scope": "精简后保留字段/数组/拓扑/Schema/接口/路径核查，不求解",
+  "passed": true,
+  "checks": [
+    {
+      "name": "retained_units",
+      "passed": true
+    },
+    {
+      "name": "retained_time",
+      "passed": true
+    },
+    {
+      "name": "retained_generators",
+      "passed": true
+    },
+    {
+      "name": "retained_loads",
+      "passed": true
+    },
+    {
+      "name": "retained_reserves",
+      "passed": true
+    },
+    {
+      "name": "retained_costs",
+      "passed": true
+    },
+    {
+      "name": "retained_network",
+      "passed": true
+    },
+    {
+      "name": "bulk_0_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "bulk_1_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "bulk_2_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "bulk_3_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "bulk_4_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "bulk_5_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "bulk_6_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "bulk_7_finite_nonnegative",
+      "passed": true
+    },
+    {
+      "name": "all_sample_metadata",
+      "passed": true
+    },
+    {
+      "name": "same_IEEE24_base_topology_38_branch_multiset",
+      "passed": true
+    },
+    {
+      "name": "schema_standard-input-2.0.schema.json",
+      "passed": true
+    },
+    {
+      "name": "schema_standard-issues-2.0.schema.json",
+      "passed": true
+    },
+    {
+      "name": "interface_no_validation_errors",
+      "passed": true
+    },
+    {
+      "name": "paired_issues_readback",
+      "passed": true
+    },
+    {
+      "name": "catalog_13_entries_4_base_systems",
+      "passed": true
+    },
+    {
+      "name": "unique_catalog_IDs",
+      "passed": true
+    },
+    {
+      "name": "no_local_paths_input.json",
+      "passed": true
+    },
+    {
+      "name": "no_replacement_char_input.json",
+      "passed": true
+    },
+    {
+      "name": "no_local_paths_issues.json",
+      "passed": true
+    },
+    {
+      "name": "no_replacement_char_issues.json",
+      "passed": true
+    },
+    {
+      "name": "no_local_paths_provenance.json",
+      "passed": true
+    },
+    {
+      "name": "no_replacement_char_provenance.json",
+      "passed": true
+    },
+    {
+      "name": "no_local_paths_README.md",
+      "passed": true
+    },
+    {
+      "name": "no_replacement_char_README.md",
+      "passed": true
+    },
+    {
+      "name": "link_input.json",
+      "passed": true
+    },
+    {
+      "name": "link_issues.json",
+      "passed": true
+    },
+    {
+      "name": "link_../../docs/profiles/chen2022-ieee24-daf-reference/README.md",
+      "passed": true
+    },
+    {
+      "name": "link_provenance.json",
+      "passed": true
+    },
+    {
+      "name": "link_../../reports/chen2022_ieee24_daf_reference_v1/data_validation.json",
+      "passed": true
+    },
+    {
+      "name": "link_../../reports/chen2022_ieee24_daf_reference_v1/checksums.sha256",
+      "passed": true
+    },
+    {
+      "name": "link_../../docs/profiles/chen2022-ieee24-daf-reference/README.md",
+      "passed": true
+    },
+    {
+      "name": "no_local_paths_README.md",
+      "passed": true
+    },
+    {
+      "name": "no_replacement_char_README.md",
+      "passed": true
+    },
+    {
+      "name": "link_../../../schema/standard-input-2.0.schema.json",
+      "passed": true
+    },
+    {
+      "name": "link_../../../schema/standard-issues-2.0.schema.json",
+      "passed": true
+    }
+  ],
+  "check_count": 42,
+  "bulk_arrays": 8,
+  "bulk_float64_values": 2525184,
+  "retained_samples": 4384,
+  "periods_per_sample": 24,
+  "numeric_core_changed": false,
+  "publication_layout": "lean-case/1.0.0",
+  "status": "with_issues",
+  "warning_count": 11,
+  "validation_errors": 0,
+  "source_conversion_validation": {
+    "date": "2026-12-07",
+    "independent_check_count": 564,
+    "passed": true,
+    "scope": "完整本地MAT→JSON及原标准映射；本报告不冒称重新逐项执行564检查"
+  },
+  "solve_status": "not_run",
+  "independent_solution_check": "not_run",
+  "rights_status": "UNVERIFIED"
+}
