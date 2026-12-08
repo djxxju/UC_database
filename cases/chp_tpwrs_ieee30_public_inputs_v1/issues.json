@@ -1,0 +1,75 @@
+{
+  "format": "ucdi.issues",
+  "version": "2.0.0",
+  "case_id": "chp_tpwrs_ieee30_public_inputs_v1",
+  "status": "with_issues",
+  "profile": "chp-tpwrs-ieee30-dc-uc/1.0.0",
+  "source": {
+    "name": "input.json",
+    "sha256": "447fe02a53ded806bbd4dbc053812c88d1c5ebc502f1b7ebfecc8e4f1d105d72"
+  },
+  "items": [
+    {
+      "code": "PUBLIC_SOURCE_VARIANT",
+      "path": "/data/extensions/source_commit",
+      "message": "本例锁定作者公开仓库提交，不保证与中文或英文论文某个表格的精确实验输入同版。",
+      "severity": "warning"
+    },
+    {
+      "code": "AUTHOR_BOUNDARIES",
+      "path": "/data/extensions/operating_rules",
+      "message": "保留自由首期、相邻期逻辑/爬坡和末端截断；不补全停/固定历史或周期边界。",
+      "severity": "info"
+    },
+    {
+      "code": "DECLARED_RESERVE_INACTIVE",
+      "path": "/data/extensions/operating_rules/reserve",
+      "message": "原表已给10%比例，作者basic活动实现未施加备用约束；不写显式零备用，也不新增备用需求。",
+      "severity": "info"
+    },
+    {
+      "code": "MW_FLOW_LIMIT_EXTENSION",
+      "path": "/data/network/branches",
+      "message": "全41条双向±75MW保留source_limit。既有接口完整保存该扩展，不等于消费者已使用其MW语义，不能误填MVA额定值。",
+      "severity": "info"
+    },
+    {
+      "code": "AUTHOR_PTDF_RULE",
+      "path": "/data/extensions/operating_rules/network",
+      "message": "保留作者参考行列设1E8后求逆的PTDF规则；未改为另一slack方法、未新增基准或舍入。",
+      "severity": "info"
+    },
+    {
+      "code": "SOURCE_PWL_COST",
+      "path": "/data/costs",
+      "message": "活动三段生产费用点、在线截距门控和同值启停事件费完整保留；不另加空载费。",
+      "severity": "info"
+    },
+    {
+      "code": "SOURCE_COST_SYMBOL",
+      "path": "/data/costs",
+      "message": "保留$符号和1h期/逐次计费口径，币种代码及价格年份未明，不私补。",
+      "severity": "info"
+    },
+    {
+      "code": "SELECTED_AUTHOR_24_PERIOD_SCOPE",
+      "path": "/data/time",
+      "message": "完整发布作者basic默认24期及全部720节点负荷；未选8737源系数、8736价格等留在本地和固定源恢复，不能称为本次发布8737期UC。",
+      "severity": "info"
+    },
+    {
+      "code": "SOURCE_TRACE",
+      "path": "/data/extensions/source_mapping",
+      "message": "精简不嵌入原表/token/公式/结果副本；源版本、原始SHA和恢复URL见provenance，原件本地不改。",
+      "severity": "info"
+    },
+    {
+      "code": "RIGHTS_UNVERIFIED",
+      "path": "/data/extensions/source_commit",
+      "message": "固定仓库及当前GitHub元数据未见明确再分发许可证，权利状态UNVERIFIED，本包不替第三方源数据授予开放许可。",
+      "severity": "warning"
+    }
+  ],
+  "export_view": "standard",
+  "input_sha256": "447fe02a53ded806bbd4dbc053812c88d1c5ebc502f1b7ebfecc8e4f1d105d72"
+}

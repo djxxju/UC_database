@@ -1,0 +1,50 @@
+{
+  "case_id": "chp_tpwrs_ieee30_public_inputs_v1",
+  "profile": "chp-tpwrs-ieee30-dc-uc/1.0.0",
+  "validation_status": "passed_local_input_and_release_projection_checks",
+  "checked_on": "2026-12-08",
+  "checks": 92,
+  "failed": 0,
+  "input_sha256": "447fe02a53ded806bbd4dbc053812c88d1c5ebc502f1b7ebfecc8e4f1d105d72",
+  "input_bytes": 61458,
+  "counts": {
+    "generators": 6,
+    "buses": 30,
+    "branches": 41,
+    "loads": 30,
+    "periods": 24,
+    "node_load_values": 720,
+    "cost_entries": 18
+  },
+  "physical_values_unchanged": true,
+  "active_periods_preserved": 24,
+  "source_trace_caches_excluded": true,
+  "existing_api_readback": "with_issues",
+  "source_diagnostics": 10,
+  "native_MW_branch_limit_semantic_consumer": "not_claimed; values preserved in source_limit",
+  "source_independent_review": {
+    "date": "2026-12-07",
+    "checks": 107259,
+    "failures": 0,
+    "scope": "full local candidate before lean release projection"
+  },
+  "release_independent_review": {
+    "status": "passed",
+    "checked_on": "2026-12-08",
+    "checks": 1536,
+    "failed": 0,
+    "scope": "direct original data and old-package exact projection, physical rules, interface and schemas,9files/6itemmanifest/links/catalog; not solver verification"
+  },
+  "shared_json_schema_validation": {
+    "input": "passed",
+    "issues": "passed"
+  },
+  "execution": {
+    "model": "not_run",
+    "solve": "not_run",
+    "independent_solution_check": "not_run",
+    "paper_reproduction": "not_run",
+    "solver_compatibility": "not_tested"
+  },
+  "rights_status": "UNVERIFIED"
+}

@@ -1,6 +1,6 @@
 {
-  "case_count": 13,
-  "system_count": 4,
+  "case_count": 14,
+  "system_count": 5,
   "cases": [
     {
       "case_id": "ucjl_orlib_10_0_1_w_native_v1",
@@ -64,7 +64,7 @@
         "summary": "results/orlib_20_0_1_w/reference_results.csv",
         "verification": "results/orlib_20_0_1_w/verification.json",
         "readme": "results/orlib_20_0_1_w/README.md",
-        "target_relative_gap": 1e-05,
+        "target_relative_gap": 0.00001,
         "achieved_relative_gap": 0.0008693708813969019,
         "full_candidates_distributed": false
       },
@@ -102,7 +102,7 @@
         "verification": "results/orlib_50_0_1_w/verification.json",
         "readme": "results/orlib_50_0_1_w/README.md",
         "target_relative_gap": 0.0001,
-        "achieved_relative_gap": 9.96002385679896e-05,
+        "achieved_relative_gap": 0.0000996002385679896,
         "full_candidates_distributed": false
       },
       "distribution_version": "1.0.3",
@@ -142,7 +142,7 @@
         "verification": "results/rpglab_ieee24_native_v1/verification.json",
         "readme": "results/rpglab_ieee24_native_v1/README.md",
         "target_relative_gap": 0.0001,
-        "max_relative_gap": 9.9635698976145e-05,
+        "max_relative_gap": 0.000099635698976145,
         "full_candidates_distributed": false
       },
       "schema_version": "1.1.1",
@@ -320,6 +320,39 @@
       }
     },
     {
+      "case_id": "chp_tpwrs_ieee30_public_inputs_v1",
+      "path": "cases/chp_tpwrs_ieee30_public_inputs_v1",
+      "input_file": "cases/chp_tpwrs_ieee30_public_inputs_v1/input.json",
+      "n_generator_records": 6,
+      "n_buses": 30,
+      "n_physical_branches": 41,
+      "sample_count": 1,
+      "horizon_per_sample": 24,
+      "time_step_hours": 1,
+      "profile": "chp-tpwrs-ieee30-dc-uc/1.0.0",
+      "family": "network_uc_inputs",
+      "schema_version": "2.0.0",
+      "distribution_version": "1.0.0",
+      "classification": "author_public_fixed_simplified_dc_uc",
+      "data_quality": "with_issues_source_checked_selected_author24periods",
+      "model_execution": "not_run",
+      "solve_status": "not_run",
+      "independent_solution_check": "not_run",
+      "validation_report": "reports/chp_tpwrs_ieee30_public_inputs_v1/data_validation.json",
+      "checksum_manifest": "reports/chp_tpwrs_ieee30_public_inputs_v1/checksums.sha256",
+      "rights_status": "UNVERIFIED",
+      "base_system_relationship": {
+        "base_system": "IEEE30",
+        "relationship": "new30bus baseline category; author modified parameters, not another IEEE24/39/118/300 version"
+      },
+      "data_completeness": {
+        "grade": "B",
+        "reviewed_on": "2026-12-08",
+        "basis": "作者明确DC-UC、自由首期/截断末端、无活动备用约束；该简化范围主参数和规则齐备，MW限额按profile扩展读取，未求解",
+        "evidence": "cases/chp_tpwrs_ieee30_public_inputs_v1/README.md"
+      }
+    },
+    {
       "case_id": "matpower_ieee39_static_v1",
       "path": "cases/matpower_ieee39_static_v1",
       "input_file": "cases/matpower_ieee39_static_v1/input.json",
@@ -425,8 +458,8 @@
       "independent_input_review": "reports/deng2015_uc1000_ramp_inputs_v1/independent_review.json"
     }
   ],
-  "catalog_version": "1.6.0",
-  "system_count_note": "IEEE24原版、旧33记录版、openTEPES RTS24为同一物理基础电网不同版本。OR-LIB三个单节点输入计为一个基准系列。邓俊2015继承Kazarlis1996基础参数的10/100/1000三种代表规模统一为一个文献基准家族，不按前后文献或复制倍数增加物理电网计数。 本次新增IEEE39、IEEE118、IEEE300三个不同基础网络；均为静态网络输入，不计作完整UC或日样本。",
+  "catalog_version": "1.7.0",
+  "system_count_note": "IEEE24原版、旧33记录版、openTEPES RTS24为同一物理基础电网不同版本。OR-LIB三个单节点输入计为一个基准系列。邓俊2015继承Kazarlis1996基础参数的10/100/1000三种代表规模统一为一个文献基准家族，不按前后文献或复制倍数增加物理电网计数。 本次新增IEEE39、IEEE118、IEEE300三个不同基础网络；均为静态网络输入，不计作完整UC或日样本。 新增IEEE30作者公开DC-UC输入为第5个可识别多母线基础网络；同一原表两代码入口不另计系统。",
   "replicated_scale_policy": {
     "family": "deng2015",
     "retained_generator_counts": [

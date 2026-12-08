@@ -1,0 +1,111 @@
+{
+  "case_id": "chp_tpwrs_ieee30_public_inputs_v1",
+  "profile": "chp-tpwrs-ieee30-dc-uc/1.0.0",
+  "distribution_version": "1.0.0",
+  "classification": "author_public_fixed_simplified_dc_uc",
+  "source": {
+    "repository": "https://github.com/yangxiaoee/CHP_TPWRS",
+    "commit": "5a7e79048e63b8d236be150b58f36890c798f156",
+    "git_tree": "eaba948430841b07135ec164288fcd8d086605f6",
+    "acquired_date": "2026-12-06",
+    "archive": {
+      "file": "chp_code_upload.7z",
+      "bytes": 18565184,
+      "sha256": "0c887e92e891f9c2e74a6519bbfd23119d5c399a03f77e27c1a47e3c241d45ab",
+      "git_blob_sha1": "0cb9e1a68057336464bedc186535effe3f5e06e6",
+      "url": "https://raw.githubusercontent.com/yangxiaoee/CHP_TPWRS/5a7e79048e63b8d236be150b58f36890c798f156/chp_code_upload.7z"
+    },
+    "internal_files": [
+      {
+        "path": "chp_code_upload/chp_code_basic/inputdata/ieee30_modified.xlsx",
+        "bytes": 643051,
+        "sha256": "7fcc9c518e42784578df47ce2f50b6cdc3b3cede9f2be23ed443da5637765f74"
+      },
+      {
+        "path": "chp_code_upload/chp_code_basic/data.py",
+        "bytes": 4240,
+        "sha256": "b99a473851092e20022fe8afebc696603d7e06f6077d91c2bc4e33c6a5a7012e"
+      },
+      {
+        "path": "chp_code_upload/chp_code_basic/main.py",
+        "bytes": 15211,
+        "sha256": "9c8a3848dccfa5707508ec84cdbeb15b12c57f2b6392f2e7f6176a2a7511856e"
+      },
+      {
+        "path": "chp_code_upload/chp_code_basic/model.py",
+        "bytes": 125154,
+        "sha256": "51ed75fc8087b4c92b1203211e4781b0aefd590a8d207330e81f08d021485637"
+      },
+      {
+        "path": "chp_code_upload/chp_code_basic/basic_model.py",
+        "bytes": 51153,
+        "sha256": "7c4176e1689c7eb4a0b1ff92f1d9c401ec891eeaaba12988138f82cb3fc819ed"
+      },
+      {
+        "path": "chp_code_upload/chp_code_basic/func.py",
+        "bytes": 4648,
+        "sha256": "60317e65b189a9093226e9e321fe5c91598ebe52247ff517522ea59c34accf2b"
+      }
+    ],
+    "associated_paper": {
+      "title": "Convex Hull Pricing via an Explicit Formulation for the Lagrangian Dual of the Network-Constrained Unit Commitment",
+      "authors_include": [
+        "Yang Xiao",
+        "Tao Ding"
+      ],
+      "doi": "10.1109/TPWRS.2025.3648362",
+      "exact_experiment_identity": "UNVERIFIED"
+    },
+    "relation": "author fixed repository version; not a claim of exact paper experiment reproduction"
+  },
+  "rights": {
+    "status": "UNVERIFIED",
+    "checked_on": "2026-12-08",
+    "repository_license_metadata": null,
+    "evidence": "fixed tree contains only7z; archive filename inventory has no clear data LICENSE/COPYING/README; solver-license files not read or redistributed",
+    "grant": "no new license granted for third-party source data"
+  },
+  "conversion": {
+    "source_candidate": "IEEE30-01",
+    "source_case_id": "yangxiaoee_chp_tpwrs_ieee30_source_candidate",
+    "source_input_sha256": "44dbb9ea24b215f9fec129b5c5a2e8108f8dbdfc008607c889df92b153c09eb7",
+    "published_input_sha256": "447fe02a53ded806bbd4dbc053812c88d1c5ebc502f1b7ebfecc8e4f1d105d72",
+    "active_case_periods_preserved": 24,
+    "active_node_load_values_preserved": 720,
+    "active_physical_values_changed": false,
+    "source_rules_added_from_code": "explicit author PTDF1E8 construction and strict balance; no new physical default",
+    "raw_source_tables_embedded": false,
+    "raw_source_retained_locally": true,
+    "source_long_series": {
+      "loadc_values": 8737,
+      "price_rows": 8736,
+      "in_this_selected_uc_instance": false,
+      "release_claim": "author basic24-period instance, not a release of all8737periods"
+    },
+    "excluded": [
+      "raw workbook/PDF/archive/code copies",
+      "raw table layout/token/formula caches",
+      "unused long source coefficient/price series",
+      "other author code entry view",
+      "author output/results",
+      "backups/worklogs/tools credentials"
+    ]
+  },
+  "validation": {
+    "source_independent_checks": 107259,
+    "source_check_date": "2026-12-07",
+    "source_check_scope": "full local source and candidate before lean projection",
+    "release_independent_review": {
+      "status": "passed",
+      "checked_on": "2026-12-08",
+      "checks": 1536,
+      "failed": 0,
+      "scope": "direct original data and old-package exact projection, physical rules, interface and schemas,9files/6itemmanifest/links/catalog; not solver verification"
+    },
+    "standard_api": "build/save/load/validate",
+    "status": "with_issues",
+    "solve_status": "not_run",
+    "independent_solution_check": "not_run",
+    "solver_compatibility": "not_tested"
+  }
+}
