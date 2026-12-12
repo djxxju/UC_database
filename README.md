@@ -19,7 +19,7 @@ UC_database/
 
 ## 算例索引
 
-共 14 个算例条目：11 个 UC 相关输入或模型版本，以及 3 个经典静态网络输入。RPG IEEE24 两版、RTS24与Chen2022 DAF参考输入登记为同一24节点基础电网的不同文献版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族，仅保留10/100/1000三个代表规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
+共 15 个算例条目：12 个 UC 相关输入或模型版本，以及 3 个经典静态网络输入。RPG IEEE24 两版、RTS24与Chen2022 DAF参考输入登记为同一24节点基础电网的不同文献版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族，仅保留10/100/1000三个代表规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
 
 ### 单节点
 
@@ -43,6 +43,12 @@ UC_database/
 | 算例 | 机组记录 | 完备度 | 校验与结果 | 输入 |
 | --- | ---: | --- | --- | --- |
 | [CHP_TPWRS IEEE30作者公开版](cases/chp_tpwrs_ieee30_public_inputs_v1/README.md) | 6 | B | 作者basic24期，源值/接口检查通过，未求解；MW线限按profile读取 | [JSON](cases/chp_tpwrs_ieee30_public_inputs_v1/input.json) · [问题](cases/chp_tpwrs_ieee30_public_inputs_v1/issues.json) |
+
+### 39 节点文献机组组合输入
+
+| 算例 | 机组记录 | 完备度 | 校验与结果 | 输入 |
+|---|---|---|---|---|
+| [Mena2022 均值负荷](cases/mena2022_ieee39_mean_load_v1/README.md) | 10 常规＋1 风电场 | C | 基本属性已整理，未求解 | [JSON](cases/mena2022_ieee39_mean_load_v1/input.json) |
 
 ### 39／118／300 节点（静态网络输入）
 

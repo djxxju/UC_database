@@ -1,5 +1,5 @@
 {
-  "case_count": 14,
+  "case_count": 15,
   "system_count": 5,
   "cases": [
     {
@@ -64,7 +64,7 @@
         "summary": "results/orlib_20_0_1_w/reference_results.csv",
         "verification": "results/orlib_20_0_1_w/verification.json",
         "readme": "results/orlib_20_0_1_w/README.md",
-        "target_relative_gap": 0.00001,
+        "target_relative_gap": 1e-05,
         "achieved_relative_gap": 0.0008693708813969019,
         "full_candidates_distributed": false
       },
@@ -102,7 +102,7 @@
         "verification": "results/orlib_50_0_1_w/verification.json",
         "readme": "results/orlib_50_0_1_w/README.md",
         "target_relative_gap": 0.0001,
-        "achieved_relative_gap": 0.0000996002385679896,
+        "achieved_relative_gap": 9.96002385679896e-05,
         "full_candidates_distributed": false
       },
       "distribution_version": "1.0.3",
@@ -142,7 +142,7 @@
         "verification": "results/rpglab_ieee24_native_v1/verification.json",
         "readme": "results/rpglab_ieee24_native_v1/README.md",
         "target_relative_gap": 0.0001,
-        "max_relative_gap": 0.000099635698976145,
+        "max_relative_gap": 9.9635698976145e-05,
         "full_candidates_distributed": false
       },
       "schema_version": "1.1.1",
@@ -456,6 +456,39 @@
       "derivation_status": "PROJECT_DERIVED",
       "author_original_1000_file_claimed": false,
       "independent_input_review": "reports/deng2015_uc1000_ramp_inputs_v1/independent_review.json"
+    },
+    {
+      "case_id": "mena2022_ieee39_mean_load_v1",
+      "path": "cases/mena2022_ieee39_mean_load_v1",
+      "n_generator_records": 11,
+      "n_conventional_generators": 10,
+      "n_renewable_generators": 1,
+      "n_buses": 39,
+      "n_physical_branches": 46,
+      "sample_count": 1,
+      "horizon_per_sample": 24,
+      "time_step_hours": 1,
+      "classification": "paper_parameters_with_project_mean_load",
+      "family": "network_uc_inputs",
+      "profile": "mena2022-ieee39-mean-load/1.0.0",
+      "schema_version": "2.0.0",
+      "distribution_version": "1.0.0",
+      "model_execution": "not_run",
+      "solve_status": "not_run",
+      "independent_solution_check": "not_run",
+      "data_quality": "with_issues",
+      "rights_status": "UNVERIFIED",
+      "validation_report": "reports/mena2022_ieee39_mean_load_v1/data_validation.json",
+      "checksum_manifest": "reports/mena2022_ieee39_mean_load_v1/checksums.sha256",
+      "base_system_relationship": {
+        "shares_network_topology_with": "matpower_ieee39_static_v1"
+      },
+      "data_completeness": {
+        "grade": "C",
+        "reviewed_on": "2026-12-12",
+        "basis": "基本属性已提取，单位疑义及运行输入缺口已列明",
+        "evidence": "cases/mena2022_ieee39_mean_load_v1/README.md"
+      }
     }
   ],
   "catalog_version": "1.7.0",

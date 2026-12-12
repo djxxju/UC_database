@@ -1,0 +1,51 @@
+{
+  "format": "ucdi.issues",
+  "version": "2.0.0",
+  "case_id": "mena2022_ieee39_mean_load_v1",
+  "status": "with_issues",
+  "profile": "standard-v2",
+  "source": {
+    "name": "本地标准字段/input.json",
+    "sha256": "53e9acb5da6ff075abec736079622ec3e82a9d1cd76cf1e89ab6e8ded0164403"
+  },
+  "items": [
+    {
+      "code": "UNVERIFIED",
+      "path": "/data/generators",
+      "severity": "warning",
+      "message": "表 I 爬坡系数的百分数写法待核。无已核实的期前状态、时长、出力。逐机组 RU/RD 与 initial 留空。"
+    },
+    {
+      "code": "CONFLICT",
+      "path": "/data/costs",
+      "severity": "warning",
+      "message": "表 II 启动成本单位和式(3)说明不同；原值保存在扩展中。成本条目只覆盖已明确的分项。"
+    },
+    {
+      "code": "CONFLICT",
+      "path": "/data/extensions/literature_parameters",
+      "severity": "warning",
+      "message": "排放因子表头和正文单位不同，保留原数。原表横线对应字段省略。"
+    },
+    {
+      "code": "UNVERIFIED",
+      "path": "/data/reserves",
+      "severity": "warning",
+      "message": "备用参数尚未核实。"
+    },
+    {
+      "code": "UNVERIFIED",
+      "path": "/data/generators/10",
+      "severity": "warning",
+      "message": "节点6风电场装机已知，分时可用出力待定。"
+    },
+    {
+      "code": "UNVERIFIED",
+      "path": "/data/network",
+      "severity": "warning",
+      "message": "固定网络版本见来源；与论文历史文件的一致性未核实。"
+    }
+  ],
+  "export_view": "audit",
+  "input_sha256": "af5e280d0725be6ae4798351aa3d5dc393e61624009c60761ef2024f6111564f"
+}
