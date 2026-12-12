@@ -1,0 +1,52 @@
+{
+  "format": "ucdi.issues",
+  "version": "2.0.0",
+  "case_id": "tuncer_kocuk_ieee14_pglib_typ_v1",
+  "status": "with_issues",
+  "profile": "standard-v2",
+  "source": {
+    "name": "input.json",
+    "sha256": "1f57c8a928d8a737eec8e7849d3666c910db593bc656e5427474405dd7d85a6f",
+    "related_files": [
+      {
+        "name": "issues.json",
+        "sha256": "6808bf07458b200488037ed8116e25db23319acd4fb10c0878e8121136f7bacc"
+      }
+    ],
+    "dependency_scope": "related evidence or paired diagnostics; no physical parameter defaults"
+  },
+  "items": [
+    {
+      "code": "UNVERIFIED",
+      "severity": "warning",
+      "path": "/data/network",
+      "message": "采用配套说明所指PGLib的固定版本v21.07；作者具体历史提交未注明。"
+    },
+    {
+      "code": "SOURCE_VERSION",
+      "severity": "warning",
+      "path": "/data/loads",
+      "message": "有功曲线2、3按附件编号，与预印本表IV列序有差异。"
+    },
+    {
+      "code": "UNVERIFIED",
+      "severity": "warning",
+      "path": "/data/reserves",
+      "message": "未取得单独的逐时备用需求，不补零。"
+    },
+    {
+      "path": "/data/costs",
+      "message": "未取得单列停机费用。",
+      "code": "UNVERIFIED",
+      "severity": "warning"
+    },
+    {
+      "path": "/data/generators",
+      "message": "未取得独立启停出力上限。期前历史按论文循环日边界处理。",
+      "code": "UNVERIFIED",
+      "severity": "warning"
+    }
+  ],
+  "export_view": "audit",
+  "input_sha256": "1f57c8a928d8a737eec8e7849d3666c910db593bc656e5427474405dd7d85a6f"
+}

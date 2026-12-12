@@ -19,7 +19,7 @@ UC_database/
 
 ## 算例索引
 
-共 14 个算例条目：11 个 UC 相关输入或模型版本，以及 3 个经典静态网络输入。RPG IEEE24 两版、RTS24与Chen2022 DAF参考输入登记为同一24节点基础电网的不同文献版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族，仅保留10/100/1000三个代表规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
+共 15 个算例条目：12 个 UC 相关输入或模型版本，以及 3 个经典静态网络输入。RPG IEEE24 两版、RTS24与Chen2022 DAF参考输入登记为同一24节点基础电网的不同文献版本。OR-LIB 有 3 个单节点算例。邓俊2015（继承Kazarlis基础参数）统一作为一个文献家族，仅保留10/100/1000三个代表规模。按节点数、机组记录数和数据完备度排序。点击算例名称可查看来源、容量、负荷、网络、约束和校验状态。[分类规则](docs/classification.md) · [机器可读索引](catalog.json)
 
 ### 单节点
 
@@ -28,6 +28,12 @@ UC_database/
 | [OR-LIB 10 台](cases/ucjl_orlib_10_0_1_w_native_v1/README.md) | 10 | B | Gurobi、COPT 与独立验解完成，含 0.243366 MWh 削负荷 | [JSON](cases/ucjl_orlib_10_0_1_w_native_v1/input.json) |
 | [OR-LIB 20 台](cases/orlib_20_0_1_w/README.md) | 20 | B | COPT 限时得到候选，独立验解通过 | [JSON](cases/orlib_20_0_1_w/input.json) |
 | [OR-LIB 50 台](cases/orlib_50_0_1_w/README.md) | 50 | B | COPT 达到 0.01% gap 门槛，独立验解通过 | [JSON](cases/orlib_50_0_1_w/input.json) |
+
+### 14 节点
+
+| 算例 | 机组记录 | 完备度 | 校验与结果 | 输入 |
+|---|---|---|---|---|
+| [Tuncer–Kocuk IEEE14](cases/tuncer_kocuk_ieee14_pglib_typ_v1/README.md) | 5（2 台有功机组、3 台同步调相机） | C | 作者附件规则展开，24 小时输入校验完成，未求解 | [JSON](cases/tuncer_kocuk_ieee14_pglib_typ_v1/input.json) · [问题](cases/tuncer_kocuk_ieee14_pglib_typ_v1/issues.json) |
 
 ### 24 节点
 

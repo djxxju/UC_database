@@ -1,0 +1,29 @@
+{
+  "doi": "10.1109/TPWRS.2022.3206136",
+  "paper": "An MISOCP-Based Decomposition Approach for the Unit Commitment Problem with AC Power Flows",
+  "archive": "https://www.dropbox.com/s/lt0ad0gwcjxqqfz/ACUC-instances.zip?dl=1",
+  "archive_sha256": "16f18f8e62457ad3d87e0bdd150bda24329163b2c30b2607dcf091fa393cf135",
+  "members": [
+    "paper-instances/nesta_case14_ieee.txt",
+    "paper-instances/_readme_.txt"
+  ],
+  "network": "https://github.com/power-grid-lib/pglib-opf/blob/v21.07/pglib_opf_case14_ieee.m",
+  "source_sha256": {
+    "nesta_case14_ieee.txt": "0418c79a322cf7ad8ff720a9f1bca1b0d9bacc101228d62deac763bad9ea7072",
+    "pglib_opf_case14_ieee.m": "61d40b45b06d6e6872aeb0525404bc94ba52b0fdcc7ba33613502d9b0d461a51",
+    "_readme_.txt": "ceb44e7f3b5a35163a855c5cead0c8142a49968d556fd08ae46c2984ef301418"
+  },
+  "rights": "综合整理数据再分发权 UNVERIFIED",
+  "mapping": {
+    "network": "PGLib bus、branch、baseMVA 经接口投影",
+    "generators": "PGLib gen 限值与作者 Generator Types 和 _readme_ 三类规则",
+    "costs": "gencost 生产系数；在线固定费5倍线性系数，启动费100倍",
+    "loads": "Bus Types 和附件 profile1/2/3 乘节点 Pd；公共无功 profile 乘节点 Qd，保留符号"
+  },
+  "single_paper_case_status": "author_attachment_identified_exact_experimental_base_version_unverified",
+  "single_paper_case_note": "已登记为一个独立研究算例，采用 Tuncer 与 Kocuk 作者附件的类型表和展开规则，底库固定为 PGLib-OPF v21.07。作者实验所用底库的精确版本待核。",
+  "local_registration": "tuncer_kocuk_ieee14_pglib_typ_v1",
+  "case_id": "tuncer_kocuk_ieee14_pglib_typ_v1",
+  "input_sha256": "1f57c8a928d8a737eec8e7849d3666c910db593bc656e5427474405dd7d85a6f",
+  "issues_sha256": "651e80d61e8db6f454995ad168628706abc5247ebaf5310f0e23d1c882d2ad5c"
+}

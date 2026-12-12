@@ -1,0 +1,52 @@
+{
+  "schema": "通过",
+  "interface_readback": "通过",
+  "buses": 14,
+  "branches": 20,
+  "records": 5,
+  "positive_active_capacity_records": 2,
+  "periods": 24,
+  "system_hourly_MW": [
+    173.716,
+    165.259,
+    158.7,
+    156.802,
+    157.494,
+    162.346,
+    179.632,
+    199.575,
+    216.099,
+    224.956,
+    235.401,
+    241.167,
+    243.615,
+    244.839,
+    247.15,
+    250.272,
+    253.482,
+    247.53,
+    248.741,
+    240.284,
+    236.568,
+    223.685,
+    198.304,
+    188.251
+  ],
+  "nominal_capacity_MW": 399,
+  "solve": "not_run",
+  "source_recalculation": {
+    "sha256_files": 3,
+    "generator_field_values_checked": 40,
+    "cost_coefficients_and_startup_values_checked": 20,
+    "hourly_P_Q_values_checked": 672,
+    "result": "passed"
+  },
+  "case_id": "tuncer_kocuk_ieee14_pglib_typ_v1",
+  "export_validation": {
+    "standard_v2_readback": "passed",
+    "both_schemas": "passed",
+    "physical_data_equal_to_audited_input": true,
+    "three_source_hashes": "matched",
+    "solve": "not_run"
+  }
+}
