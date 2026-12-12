@@ -1,0 +1,51 @@
+{
+  "curation_date": "2026-12-08",
+  "P": {
+    "authors": [
+      "Rodrigo Mena",
+      "Cristóbal Catalán",
+      "Pablo Viveros",
+      "Enrico Zio"
+    ],
+    "title": "A Two-Stage Stochastic Unit Commitment Model for Wind-integrated Power Systems Flexibility Assessment",
+    "conference": "PMAPS 2022",
+    "doi": "https://doi.org/10.1109/PMAPS53380.2022.9810585",
+    "repository": "https://re.public.polimi.it/handle/11311/1227424",
+    "pdf": "https://re.public.polimi.it/bitstream/11311/1227424/1/A_Two-Stage_Stochastic_Unit_Commitment_Model_for_Wind-integrated_Power_Systems_Flexibility_Assessment.pdf",
+    "evidence": "机构库在线版本；本机获取原始PDF未成功，原件SHA256未核实"
+  },
+  "N": {
+    "url": "https://raw.githubusercontent.com/MATPOWER/matpower/67975794a660ea4cf5c7e59204a336c7c1fcbb30/data/case39.m",
+    "source_file": "UC_dataset/learning/辅助材料/IEEE经典算例整理_20261130_01/source/data/case39.m",
+    "sha256": "440833f998d1d8768c620477dacb6afd4e03f25f394bb0d200524513ad3fdc3c",
+    "relationship": "论文引用MATPOWER case39；本整理固定使用项目已有版本，作者历史版本一致性未核实"
+  },
+  "rights": "仅本地研究整理，数据再分发许可 UNVERIFIED",
+  "interface": "uc_data_interface.standard_v2: build_input + save_input + validate_input；机组列适配与现有标准网络组合后由接口校验导出",
+  "source_hashes": {
+    "机组参数.json": "3f855d5dc60c9d1e5a245b48a2e97e97e9e61ae056b2fa8f968f18904349bca9",
+    "网络.json": "cc7bcb829772f269331c3a99af1e12441f347f843cb36f78c730dcd339f65ab9",
+    "系统负荷.json": "56412165218b510de78a3dbca99ab54f5454e360fb284856cff13866b7a577c7",
+    "节点负荷分配.json": "5dd027deba1bc3325f7be4cb5eb0b52ec6266f8f9101c001fb9b0806d9fc636d",
+    "来源.json": "b10d010086e156d74b122918a6d98579489be8802aa6a84da8432c44d5c8fc26"
+  },
+  "standard_network_template": {
+    "file": "UC_dataset/learning/辅助材料/IEEE经典算例整理_20261130_01/upload/cases/matpower_ieee39_static_v1/input.json",
+    "sha256": "a0677e44cd4ffa52b70f1400ddf1215844ab5b56925a7652fc4820904cdd2fd4"
+  },
+  "fields": {
+    "generators": "P 表 I 第4页，按节点号映射。Pstart/Pshut 来源于 §IV.A 启停爬坡取最小出力。wind:6 见 §IV.A。",
+    "costs": "P 表 II 第4页，c1 为变动运维、c0 为在线固定成本；另存逐 MW 出力变化成本。两项均为分项，不代表完整燃料或总成本。",
+    "network": "N 原矩阵经已有 IEEE39 接口映射；仅沿用网络。",
+    "loads": "D1 逐节点24小时分配；系统均值和标准差源自 P 表 III 第5页，仅作为统计量留扩展。",
+    "extensions": "表 I、II、III 以及 §IV.A 风机参数；原表横线不换算为0。",
+    "additional_costs": "P 第5页 IV.A；失供惩罚和风电变动运维费"
+  },
+  "input_sha256": "af5e280d0725be6ae4798351aa3d5dc393e61624009c60761ef2024f6111564f",
+  "issues_sha256": "08597ac033a7560e013ec751cc35c88f62d8881f9e4e2d808adc6186751a4409",
+  "source_standard_sha256": {
+    "input.json": "53e9acb5da6ff075abec736079622ec3e82a9d1cd76cf1e89ab6e8ded0164403",
+    "issues.json": "2d760179e05c089949b04d3eac27938145495c214d308a0efc41e4f756dfb079"
+  },
+  "case_id": "mena2022_ieee39_mean_load_v1"
+}

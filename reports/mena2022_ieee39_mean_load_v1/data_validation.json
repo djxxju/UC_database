@@ -1,0 +1,15 @@
+{
+  "case_id": "mena2022_ieee39_mean_load_v1",
+  "date": "2026-12-12",
+  "schema_and_interface": "passed",
+  "source_hashes": "matched",
+  "buses": 39,
+  "branches": 46,
+  "conventional": 10,
+  "wind_farms": 1,
+  "periods": 24,
+  "nodal_sum_max_error_MW": 2.000024323933758e-08,
+  "independent_review_scope": "既有标准输入及5份整理源哈希、启停限制、成本分项及未取得字段；本次补列第5页两项成本由主智能体核对",
+  "solve": "not_run",
+  "rights": "UNVERIFIED"
+}
